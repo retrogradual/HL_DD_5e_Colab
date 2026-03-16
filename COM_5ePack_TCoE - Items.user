@@ -338,7 +338,7 @@ endif
 
 field[CustDesc].text = "{b}Limbs{/b}: " & iLim & "\n{b}Scalp{/b}: " & iSca & "\n{b}Torso{/b}: " & iTor]]></eval>
     </thing>
-  <thing id="p5CRemTatLim" name="Remove Tattoo Limitations" description="This adjustment removes the limitations on tattoo coverage. You can put as many tatoos as you like on your character, disregarding their placement and coverage as outlined in Tasha&apos;s Cauldon of Everything." compset="InPlay" uniqueness="unique">
+  <thing id="p5CRemTatLim" name="Remove Tattoo Limitations" description="This adjustment removes the limitations on tattoo coverage. You can put as many tattoos as you like on your character, disregarding their placement and coverage as outlined in Tasha&apos;s Cauldron of Everything." compset="InPlay" uniqueness="unique">
     <usesource source="5eTCoE"/>
     <tag group="OthAdjCat" tag="Equipment"/>
     <tag group="Helper" tag="NoIncr"/>
@@ -718,7 +718,7 @@ if (field[usrChosen1].chosen.tagis[thingid.5CNoSkin] <> 0) then
  @valid = 0
  endif]]></evalrule>
     </thing>
-  <thing id="io5CTatBld" name="Blood Fury Tattoo" description="To attune to a magical tattoo, you must press the needle to your skin where you want the tattoo to appear for the length of the attunement process. At the end of the process, the needle becomes the ink that appears on your skin. When the attunement ends, the tattoo vanishes and the needle reappears in your space.\n\n{b}Bloodthirsty Strikes{/b}. The tattoo has 10 charges, and it regains all spent charges each dawn. While this tattoo is on your skin, you gain these benefits:\n• When you hit a creature with a weapon attack, you can spend a charge to deal an additional 4d6 necrotic damage to the target, and you regain a number of hit points equal to the necrotic damage dealt.\n• When a creature you can see damages you, you can spend a charge and use your reaction to make a melee attack against that creature, with advantage the attack roll." compset="Wondrous">
+  <thing id="io5CTatBld" name="Blood Fury Tattoo" description="To attune to a magical tattoo, you must press the needle to your skin where you want the tattoo to appear for the length of the attunement process. At the end of the process, the needle becomes the ink that appears on your skin. When the attunement ends, the tattoo vanishes and the needle reappears in your space.\n\n{b}Bloodthirsty Strikes{/b}. The tattoo has 10 charges, and it regains all spent charges each dawn. While this tattoo is on your skin, you gain these benefits:\n• When you hit a creature with a weapon attack, you can spend a charge to deal an additional 4d6 necrotic damage to the target, and you regain a number of hit points equal to the necrotic damage dealt.\n• When a creature you can see damages you, you can spend a charge and use your reaction to make a melee attack against that creature, with advantage on the attack roll." compset="Wondrous">
     <fieldval field="trkMax" value="10"/>
     <usesource source="5eTCoE"/>
     <tag group="User" tag="Tracker"/>
@@ -1220,7 +1220,7 @@ if (field[usrChosen1].chosen.tagis[thingid.5CNoSkin] <> 0) then
     <tag group="AddReq" tag="ArmorNone"/>
     <tag group="CalcAC" tag="Shield"/>
     </thing>
-  <thing id="i5CMnSck1" name="Moon Sickle +1" description="While holding this magical sickle, you receive a +1 bonus to the spell attack rolls and saving trow DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
+  <thing id="i5CMnSck1" name="Moon Sickle +1" description="While holding this magical sickle, you receive a +1 bonus to the spell attack rolls and saving throw DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
     <fieldval field="Bonus" value="1"/>
     <fieldval field="miTypeDet" value="sickle"/>
     <fieldval field="miAttunTxt" value="requires attunement by a druid or ranger"/>
@@ -1243,7 +1243,7 @@ hero.childfound[cHelpRgC].field[cSplSaveDC].value += field[Bonus].value</eval>
       <bootstrap thing="wSickle"></bootstrap>
       </child>
     </thing>
-  <thing id="i5CMnSck2" name="Moon Sickle +2" description="While holding this magical sickle, you receive a +2 bonus to the spell attack rolls and saving trow DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
+  <thing id="i5CMnSck2" name="Moon Sickle +2" description="While holding this magical sickle, you receive a +2 bonus to the spell attack rolls and saving throw DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
     <fieldval field="Bonus" value="2"/>
     <fieldval field="miTypeDet" value="sickle"/>
     <fieldval field="miAttunTxt" value="requires attunement by a druid or ranger"/>
@@ -1266,7 +1266,7 @@ hero.childfound[cHelpRgC].field[cSplSaveDC].value += field[Bonus].value</eval>
       <bootstrap thing="wSickle"></bootstrap>
       </child>
     </thing>
-  <thing id="i5CMnSck3" name="Moon Sickle +3" description="While holding this magical sickle, you receive a +3 bonus to the spell attack rolls and saving trow DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
+  <thing id="i5CMnSck3" name="Moon Sickle +3" description="While holding this magical sickle, you receive a +3 bonus to the spell attack rolls and saving throw DCs of your druid and ranger spells. You&apos;re also able to use the sickle as a spellcasting focus for those spells.\n\nWhen you cast a spell that restores hit points, you can add 1d4 to the amount restored, so long as you&apos;re holding this sickle." compset="MagicWep">
     <fieldval field="miTypeDet" value="sickle"/>
     <fieldval field="miAttunTxt" value="requires attunement by a druid or ranger"/>
     <fieldval field="Bonus" value="3"/>
@@ -1550,7 +1550,7 @@ field[trkMax].value += 1]]></eval>
     <tag group="User" tag="NoAutoName"/>
     <eval phase="PreLevel" priority="10000">perform assign[Helper.ShowSpec]</eval>
     </thing>
-  <thing id="io5CMghSrvL" name="Mighty Servant of Leuk-o" description="This 10-foot-tall machine becomes an animate construct when piloted by up to two Medium creatures. It contains enough space for 1 ton of cargo and the crew compartment within.\n\n{b}Dangerous Attunement{/b}. Two creatures can be attuned to the servant at a time. Nothing happens if a third creature tries to attune to it. Its controls are accessed by a hatch in its upper back, which is opens easily when no creatures attuned to it.\nAttuning to the artifact requires two hours, which can be part of a long rest. During that time, you must be inside the servant, interacting with its controls. While crew members are attuning to it, any creature or structure outside and within 50 feet of the servant has a 25 percent chance of being accidentally targeted by one of its Destructive Fist attacks once. This process must occur every time a creature attunes itself to the artifact.\n\n{b}Controlling the Servant{/b}. Any creatures are attuned to the artifact, can open the hatch easily. Other creatures must use an action to make a successful DC 25 Dexterity check with thieves&apos; tools to open it. The {i}knock{/i} spell cast on the hatch also opens it until the beginning of the caster&apos;s next turn. A creature can spend 10 feet of movement to enter or exit through the hatch. Those inside the artifact have total cover from effects coming from outside it, and can see outside the construct without obstruction.\nWhile inside the servant, you can use the controls to command it command it. During your turn (for either attuned creature), you can command it in these ways:\n• Open or close the hatch (no action needed, once per turn)\n• Move the servant up to its speed (no action needed)\n• Take one of the actions in the servant&apos;s stat block, or some other action. (requires your action)\n• Make one Destructive Fist attack against a creature that provokes an attack of opportunity from the servant (requires your reaction)\nWhile there are no attuned creatures inside the servant, it is an inert object.\n\n{b}Ghost in the Machine{/b}. Once every 24 hours, the servant, at the DM&apos;s discretion, takes one action while uncrewed. If the servant loses half of its hit points or more, each creature attuned to it must make a DC 20 Wisdom save. On a failure, the attuned creature is charmed for 24 hours. While charmed in this way, the creature goes on a rampage, trying to destroy structures and attack any unattuned creatures within sight of the servant, starting with those threatening the artifact. It uses the servant for this rampage, if able.\n\n{b}Self-Destruct{/b}. Attuning to the servant does not reveal its self destruct code. But if they determine the series of controls to engage it (the DM determines how this discovery is made, if at all), the two attuned crew members can spend their actions on 3 consecutive rounds performing the command inside the artifact. When they begin doing so, the servant uses its Ghost in the Machine property to turn the crew members against each other.\nIf the crew members successfully input the code, at the end of the third round, the servant explodes. Every creature in a 100-foot-radius sphere centered on the servant must make a DC 25 Dexterity save. A creature takes 87 (25d6) force damage, 87 (25d6) lightning damage, and 87 (25d6) thunder damage on a failure, or half that on a success. Objects and structures in the area take triple damage. Creatures inside the servant are killed instantly and leave behind no remains.\n2d6 days later, parts of the servant (two arms, two legs, a lower torso, and an upper torso) drop from the sky in random places within 1,000 miles of the explosion. If brought within 5 feet of one another, the pieces reconnect and reform the servant.\n\n{b}Destroying the Servant{/b}. After it has self-destructed, the servant can be permanently destroyed if its disconnected pieces are be melted down in one of the forge-temples of its creators. Alternatively, if the servant strikes the Machine of Lum the Mad, both artifacts explode in an eruption that is three times the size and three times the damage as the servant&apos;s self-destruct property.\n\n{i}Note: You can select the Mighty Servant of Leuk-o in the Encounter Builder to add it to your portfolio.{i}" compset="Wondrous">
+  <thing id="io5CMghSrvL" name="Mighty Servant of Leuk-o" description="This 10-foot-tall machine becomes an animate construct when piloted by up to two Medium creatures. It contains enough space for 1 ton of cargo and the crew compartment within.\n\n{b}Dangerous Attunement{/b}. Two creatures can be attuned to the servant at a time. Nothing happens if a third creature tries to attune to it. Its controls are accessed by a hatch in its upper back, which is opens easily when no creatures attuned to it.\nAttuning to the artifact requires two hours, which can be part of a long rest. During that time, you must be inside the servant, interacting with its controls. While crew members are attuning to it, any creature or structure outside and within 50 feet of the servant has a 25 percent chance of being accidentally targeted by one of its Destructive Fist attacks once. This process must occur every time a creature attunes itself to the artifact.\n\n{b}Controlling the Servant{/b}. Any creatures are attuned to the artifact, can open the hatch easily. Other creatures must use an action to make a successful DC 25 Dexterity check with thieves&apos; tools to open it. The {i}knock{/i} spell cast on the hatch also opens it until the beginning of the caster&apos;s next turn. A creature can spend 10 feet of movement to enter or exit through the hatch. Those inside the artifact have total cover from effects coming from outside it, and can see outside the construct without obstruction.\nWhile inside the servant, you can use the controls to command it command it. During your turn (for either attuned creature), you can command it in these ways:\n• Open or close the hatch (no action needed, once per turn)\n• Move the servant up to its speed (no action needed)\n• Take one of the actions in the servant&apos;s stat block, or some other action. (requires your action)\n• Make one Destructive Fist attack against a creature that provokes an attack of opportunity from the servant (requires your reaction)\nWhile there are no attuned creatures inside the servant, it is an inert object.\n\n{b}Ghost in the Machine{/b}. Once every 24 hours, the servant, at the DM&apos;s discretion, takes one action while uncrewed. If the servant loses half of its hit points or more, each creature attuned to it must make a DC 20 Wisdom save. On a failure, the attuned creature is charmed for 24 hours. While charmed in this way, the creature goes on a rampage, trying to destroy structures and attack any unattuned creatures within sight of the servant, starting with those threatening the artifact. It uses the servant for this rampage, if able.\n\n{b}Self-Destruct{/b}. Attuning to the servant does not reveal its self destruct code. But if they determine the series of controls to engage it (the DM determines how this discovery is made, if at all), the two attuned crew members can spend their actions on 3 consecutive rounds performing the command inside the artifact. When they begin doing so, the servant uses its Ghost in the Machine property to turn the crew members against each other.\nIf the crew members successfully input the code, at the end of the third round, the servant explodes. Every creature in a 100-foot-radius sphere centered on the servant must make a DC 25 Dexterity save. A creature takes 87 (25d6) force damage, 87 (25d6) lightning damage, and 87 (25d6) thunder damage on a failure, or half that on a success. Objects and structures in the area take triple damage. Creatures inside the servant are killed instantly and leave behind no remains.\n2d6 days later, parts of the servant (two arms, two legs, a lower torso, and an upper torso) drop from the sky in random places within 1,000 miles of the explosion. If brought within 5 feet of one another, the pieces reconnect and reform the servant.\n\n{b}Destroying the Servant{/b}. After it has self-destructed, the servant can be permanently destroyed if its disconnected pieces are be melted down in one of the forge-temples of its creators. Alternatively, if the servant strikes the Machine of Lum the Mad, both artifacts explode in an eruption that is three times the size and three times the damage as the servant&apos;s self-destruct property.\n\n{i}Note: You can select the Mighty Servant of Leuk-o in the Encounter Builder to add it to your portfolio.{/i}" compset="Wondrous">
     <usesource source="5eTCoE"/>
     <tag group="Helper" tag="NeedAttune"/>
     <tag group="ItemRarity" tag="Artifact"/>
@@ -2429,7 +2429,7 @@ focus.field[cfgMax3].value += 2</eval>
     <fieldval field="cfgObject1" value="Drawn Tooth"/>
     <tag group="Helper" tag="Allow1Abil"/>
     </thing>
-  <thing id="c5CTthDN01" name="01 - The Staring Cats of Uldun-dar" description="{b}D20 Roll:{/b} 1\n{b}Type of Tooth:{/b} ivory cat molar\n{b}Creatures Summoned:{/b} 9 cats\n{b}Implanted Effect:{/b} The tooth has 8 charges. You can use an action to spend 1 charge to cast {i}revivify{/i} from the tooth. If you are dead at the beginning of your turn, the tooth spends 1 charge and casts {i}revivify{/i} on you." compset="CustomSpec" summary="Implant or sown this ivory cat molar for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN01" name="01 - The Staring Cats of Uldun-dar" description="{b}D20 Roll:{/b} 1\n{b}Type of Tooth:{/b} ivory cat molar\n{b}Creatures Summoned:{/b} 9 cats\n{b}Implanted Effect:{/b} The tooth has 8 charges. You can use an action to spend 1 charge to cast {i}revivify{/i} from the tooth. If you are dead at the beginning of your turn, the tooth spends 1 charge and casts {i}revivify{/i} on you." compset="CustomSpec" summary="Implant or sow this ivory cat molar for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2449,7 +2449,7 @@ field[livename].text = "The Staring Cats of Uldun-dar"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN02" name="02 - Duggle&apos;s Surprising Day" description="{b}D20 Roll:{/b} 2\n{b}Type of Tooth:{/b} human molar\n{b}Creatures Summoned:{/b} 1 commoner\n{b}Implanted Effect:{/b} When you complete a long rest, the tooth casts sanctuary (save DC 18) on you, and the spell lasts for 24 hours or until you break it." compset="CustomSpec" summary="Implant or sown this human molar for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN02" name="02 - Duggle&apos;s Surprising Day" description="{b}D20 Roll:{/b} 2\n{b}Type of Tooth:{/b} human molar\n{b}Creatures Summoned:{/b} 1 commoner\n{b}Implanted Effect:{/b} When you complete a long rest, the tooth casts {i}sanctuary{/i} (save DC 18) on you, and the spell lasts for 24 hours or until you break it." compset="CustomSpec" summary="Implant or sow this human molar for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2463,7 +2463,7 @@ field[livename].text = "Duggle's Surprising Day"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN03" name="03 - The Golden Age of Dhakaan" description="{b}D20 Roll:{/b} 3\n{b}Type of Tooth:{/b} golden goblin bicuspid\n{b}Creatures Summoned:{/b} 10 goblins, 1 goblin boss\n{b}Implanted Effect:{/b} When you are hit by an attack and an ally is within 5 feet of you, you can take your reaction to cause them to be hit instead. You can&apos;t use this reaction again until you complete a short or long rest." compset="CustomSpec" summary="Implant or sown this golden goblin bicuspid for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN03" name="03 - The Golden Age of Dhakaan" description="{b}D20 Roll:{/b} 3\n{b}Type of Tooth:{/b} golden goblin bicuspid\n{b}Creatures Summoned:{/b} 10 goblins, 1 goblin boss\n{b}Implanted Effect:{/b} When you are hit by an attack and an ally is within 5 feet of you, you can take your reaction to cause them to be hit instead. You can&apos;t use this reaction again until you complete a short or long rest." compset="CustomSpec" summary="Implant or sow this golden goblin bicuspid for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2482,7 +2482,7 @@ perform assign[FeatureTyp.Reaction]
 field[trkMax].value += 1
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN04" name="04 - The Mill Road Murders" description="{b}D20 Roll:{/b} 4\n{b}Type of Tooth:{/b} halfling canine\n{b}Creatures Summoned:{/b} 3 green hags in a coven\n{b}Implanted Effect:{/b} When you damage a target that hasn&apos;t taken a turn in this combat, the target suffers an additional 3d10 slashing damage." compset="CustomSpec" summary="Implant or sow this halfling canine for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN04" name="04 - The Mill Road Murders" description="{b}D20 Roll:{/b} 4\n{b}Type of Tooth:{/b} halfling canine\n{b}Creatures Summoned:{/b} 3 green hags in a coven\n{b}Implanted Effect:{/b} When you damage a target that hasn&apos;t taken a turn in this combat, the target suffers an additional 3d10 slashing damage." compset="CustomSpec" summary="Implant or sow this halfling canine for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2495,7 +2495,7 @@ field[livename].text = "The Mill Road Murders"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN05" name="05 - Dooms of the Malpheggi" description="{b}D20 Roll:{/b} 5\n{b}Type of Tooth:{/b} emerald lizardfolk fang\n{b}Creatures Summoned:{/b} 1 lizardfolk queen and 4 lizardfolk\n{b}Implanted Effect:{/b} You gain reptilian scales, granting a +2 bonus to your AC. Also, when you complete a long rest, you must make a DC 15 Constitution save. On a failure, you gain 1 level of exhaustion." compset="CustomSpec" summary="Implant or sow this emerald lizardfolk fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN05" name="05 - Dooms of the Malpheggi" description="{b}D20 Roll:{/b} 5\n{b}Type of Tooth:{/b} emerald lizardfolk fang\n{b}Creatures Summoned:{/b} 1 lizardfolk queen and 4 lizardfolk\n{b}Implanted Effect:{/b} You gain reptilian scales, granting a +2 bonus to your AC. Also, when you complete a long rest, you must make a DC 15 Constitution save. On a failure, you gain 1 level of exhaustion." compset="CustomSpec" summary="Implant or sow this emerald lizardfolk fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2509,7 +2509,7 @@ hero.child[ArmorClass].field[Bonus].value += 2]]></eval>
     <eval phase="First"><![CDATA[field[sbName].text = "Dooms of the Malpheggi"
 field[livename].text = "Dooms of the Malpheggi"]]></eval>
     </thing>
-  <thing id="c5CTthDN06" name="06 - The Stable Hand&apos;s Secret" description="{b}D20 Roll:{/b} 6\n{b}Type of Tooth:{/b} sweet-tasting human canine\n{b}Creatures Summoned:{/b} 2 incubi\n{b}Implanted Effect:{/b} When you make a Charisma check versus a humanoid, you can roll a d10 and add the number rolled as a bonus to the result. The next dawn, the creature becomes hostile to you." compset="CustomSpec" summary="Implant or sow this sweet-tasting human canine for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN06" name="06 - The Stable Hand&apos;s Secret" description="{b}D20 Roll:{/b} 6\n{b}Type of Tooth:{/b} sweet-tasting human canine\n{b}Creatures Summoned:{/b} 2 incubi\n{b}Implanted Effect:{/b} When you make a Charisma check versus a humanoid, you can roll a d10 and add the number rolled as a bonus to the result. The next dawn, the creature becomes hostile to you." compset="CustomSpec" summary="Implant or sow this sweet-tasting human canine for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2522,7 +2522,7 @@ field[livename].text = "The Stable Hand's Secret"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN07" name="07 - The Donkey&apos;s Dream" description="{b}D20 Roll:{/b} 7\n{b}Type of Tooth:{/b} rainbow-colored donkey molar\n{b}Creatures Summoned:{/b} 1 unicorn\n{b}Implanted Effect:{/b} The tooth has 3 charges. You can use an action to spend 1 charge to touch a creature. it regains 2d8 + 2 hit points, and all diseases and poisons affecting it are removed. When you use this action, a shimmering unicorn horn appears from your forehead until the end of your turn. The tooth regains all spent charges each dawn. You also gain this flaw: When I see evil, I must fight it." compset="CustomSpec" summary="Implant or sow this rainbow-colored donkey molar for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN07" name="07 - The Donkey&apos;s Dream" description="{b}D20 Roll:{/b} 7\n{b}Type of Tooth:{/b} rainbow-colored donkey molar\n{b}Creatures Summoned:{/b} 1 unicorn\n{b}Implanted Effect:{/b} The tooth has 3 charges. You can use an action to spend 1 charge to touch a creature. it regains 2d8 + 2 hit points, and all diseases and poisons affecting it are removed. When you use this action, a shimmering unicorn horn appears from your forehead until the end of your turn. The tooth regains all spent charges each dawn. You also gain this flaw: When I see evil, I must fight it." compset="CustomSpec" summary="Implant or sow this rainbow-colored donkey molar for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2544,7 +2544,7 @@ perform assign[abAction.Action]
 perform assign[FeatureTyp.Action]
 field[trkMax].value += 3]]></eval>
     </thing>
-  <thing id="c5CTthDN08" name="08 - Beyond the Rock of Bral" description="{b}D20 Roll:{/b} 8\n{b}Type of Tooth:{/b} silver mind flayer tooth\n{b}Creatures Summoned:{/b} 2 mind flayers\n{b}Implanted Effect:{/b} You gain 120 feet of telepathy and you can cast {i}detect thoughts{i} at will, requiring no components. You also have disadvantage on Wisdom (Insight) and Wisdom (Perception) checks." compset="CustomSpec" summary="Implant or sow this silver mind flayer tooth for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN08" name="08 - Beyond the Rock of Bral" description="{b}D20 Roll:{/b} 8\n{b}Type of Tooth:{/b} silver mind flayer tooth\n{b}Creatures Summoned:{/b} 2 mind flayers\n{b}Implanted Effect:{/b} You gain 120 feet of telepathy and you can cast {i}detect thoughts{/i} at will, requiring no components. You also have disadvantage on Wisdom (Insight) and Wisdom (Perception) checks." compset="CustomSpec" summary="Implant or sow this silver mind flayer tooth for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2567,7 +2567,7 @@ doneif (field[usrIndex].value <> 1)
 #situational[hero.child[skInsight],"Disadvantage",field[thingname].text]
 #situational[hero.child[skPercep],"Disadvantage",field[thingname].text]]]></eval>
     </thing>
-  <thing id="c5CTthDN09" name="09 - The Disappearances of Half Hollow" description="{b}D20 Roll:{/b} 9\n{b}Type of Tooth:{/b} vomerine tooth of a Large toad\n{b}Creatures Summoned:{/b} 4 giant toads\n{b}Implanted Effect:{/b} Without even needing a running start, your long jump is up to 30 feet and your high jump is up to 15 feet." compset="CustomSpec" summary="Implant or sow this vomerine tooth of a Large toad for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN09" name="09 - The Disappearances of Half Hollow" description="{b}D20 Roll:{/b} 9\n{b}Type of Tooth:{/b} vomerine tooth of a Large toad\n{b}Creatures Summoned:{/b} 4 giant toads\n{b}Implanted Effect:{/b} Without even needing a running start, your long jump is up to 30 feet and your high jump is up to 15 feet." compset="CustomSpec" summary="Implant or sow this vomerine tooth of a Large toad for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2580,7 +2580,7 @@ field[livename].text = "The Disappearances of Half Hollow"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN10" name="10 - Legendry of Phantoms and Ghosts" description="{b}D20 Roll:{/b} 10\n{b}Type of Tooth:{/b} obsidian human molar\n{b}Creatures Summoned:{/b} 1 giant octopus, 1 mage, 1 specter\n{b}Implanted Effect:{/b} You can use an action to use the tooth to cast the {i}black tentacles{/i} (DC 18). Once this feature is used, it can&apos;t be used again until the next dawn." compset="CustomSpec" summary="Implant or sow this obsidian human molar for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN10" name="10 - Legendry of Phantoms and Ghosts" description="{b}D20 Roll:{/b} 10\n{b}Type of Tooth:{/b} obsidian human molar\n{b}Creatures Summoned:{/b} 1 giant octopus, 1 mage, 1 specter\n{b}Implanted Effect:{/b} You can use an action to use the tooth to cast the {i}black tentacles{/i} (DC 18). Once this feature is used, it can&apos;t be used again until the next dawn." compset="CustomSpec" summary="Implant or sow this obsidian human molar for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2594,10 +2594,10 @@ perform delete[Helper.SpecUp]]]></eval>
       <assignval field="trkMax" value="1"/>
       <assignval field="sNameMod" value="save DC 18"/>
       </bootstrap>
-    <eval phase="First"><![CDATA[field[sbName].text = "Legendry of Phantoms and Ghosts"
-field[livename].text = "Legendry of Phantoms and Ghosts"]]></eval>
+    <eval phase="First"><![CDATA[field[sbName].text = "Legendary of Phantoms and Ghosts"
+field[livename].text = "Legendary of Phantoms and Ghosts"]]></eval>
     </thing>
-  <thing id="c5CTthDN11" name="11 - The Thousand Deaths of Jander Sunstar" description="{b}D20 Roll:{/b} 11\n{b}Type of Tooth:{/b} yellowed vampire fang\n{b}Creatures Summoned:{/b} 1 vampire\n{b}Implanted Effect:{/b} You can make a bite attack as an unarmed strike. On a hit, it deals 1d6 piercing damage plus 3d6 necrotic damage. You regain a number of hit points equaling the necrotic damage dealt. However, you cannot regain hit points while you are in sunlight." compset="CustomSpec" summary="Implant or sow this yellowed vampire fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN11" name="11 - The Thousand Deaths of Jander Sunstar" description="{b}D20 Roll:{/b} 11\n{b}Type of Tooth:{/b} yellowed vampire fang\n{b}Creatures Summoned:{/b} 1 vampire\n{b}Implanted Effect:{/b} You can make a bite attack as an unarmed strike. On a hit, it deals 1d6 piercing damage plus 3d6 necrotic damage. You regain a number of hit points equaling the necrotic damage dealt. However, you cannot regain hit points while you are in sunlight." compset="CustomSpec" summary="Implant or sow this yellowed vampire fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2615,7 +2615,7 @@ field[livename].text = "Legendry of Phantoms and Ghosts"]]></eval>
     <eval phase="First"><![CDATA[field[sbName].text = "The Thousand Deaths of Jander Sunstar"
 field[livename].text = "The Thousand Deaths of Jander Sunstar"]]></eval>
     </thing>
-  <thing id="c5CTthDN12" name="12 - Nightmares of Kaggash" description="{b}D20 Roll:{/b} 12\n{b}Type of Tooth:{/b} twisted beholder tooth\n{b}Creatures Summoned:{/b} 1 beholder\n{b}Implanted Effect:{/b} You can cast {i}eyebite{/i} from the tooth as an action. Once you use this action, it can&apos;t be used again until the next dawn. Whenever you complete a long rest, roll a d20. On a 20, an aberration chosen by the DM appears within 30 feet of you and attacks." compset="CustomSpec" summary="Implant or sow this twisted beholder tooth for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN12" name="12 - Nightmares of Kaggash" description="{b}D20 Roll:{/b} 12\n{b}Type of Tooth:{/b} twisted beholder tooth\n{b}Creatures Summoned:{/b} 1 beholder\n{b}Implanted Effect:{/b} You can cast {i}eyebite{/i} from the tooth as an action. Once you use this action, it can&apos;t be used again until the next dawn. Whenever you complete a long rest, roll a d20. On a 20, an aberration chosen by the DM appears within 30 feet of you and attacks." compset="CustomSpec" summary="Implant or sow this twisted beholder tooth for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2634,7 +2634,7 @@ field[livename].text = "Nightmares of Kaggash"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN13" name="13 - Three Bridges to the Sky" description="{b}D20 Roll:{/b} 13\n{b}Type of Tooth:{/b} lapis lazuli oni fang\n{b}Creatures Summoned:{/b} 3 oni\n{b}Implanted Effect:{/b} You gain 30 feet of flying speed. You can also use the tooth to cast {i}detect magic{/i} at will. While you are attuned to fewer than 3 magic items, you gain 1 level of exhaustion that can&apos;t be removed until you are attuned to three or more magic items." compset="CustomSpec" summary="Implant or sow this lapis lazuli oni fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN13" name="13 - Three Bridges to the Sky" description="{b}D20 Roll:{/b} 13\n{b}Type of Tooth:{/b} lapis lazuli oni fang\n{b}Creatures Summoned:{/b} 3 oni\n{b}Implanted Effect:{/b} You gain 30 feet of flying speed. You can also use the tooth to cast {i}detect magic{/i} at will. While you are attuned to fewer than 3 magic items, you gain 1 level of exhaustion that can&apos;t be removed until you are attuned to three or more magic items." compset="CustomSpec" summary="Implant or sow this lapis lazuli oni fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2656,7 +2656,7 @@ field[livename].text = "Three Bridges to the Sky"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN14" name="14 - The Claws of Dragotha" description="{b}D20 Roll:{/b} 14\n{b}Type of Tooth:{/b} broken translucent fang\n{b}Creatures Summoned:{/b} 1 adult red dracolich\n{b}Implanted Effect:{/b} You can use the tooth to cast {i}create undead{/i}. Once this feature is used, it can&apos;t be used again until the next dawn. Each time you create an undead creature using the tooth, a skeleton, zombie, or ghoul also appears at a random location within 5 miles of you, seeking to kill the living. A humanoid killed by these undead rises as the same type of undead at the next midnight." compset="CustomSpec" summary="Implant or sow this broken translucent fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN14" name="14 - The Claws of Dragotha" description="{b}D20 Roll:{/b} 14\n{b}Type of Tooth:{/b} broken translucent fang\n{b}Creatures Summoned:{/b} 1 adult red dracolich\n{b}Implanted Effect:{/b} You can use the tooth to cast {i}create undead{/i}. Once this feature is used, it can&apos;t be used again until the next dawn. Each time you create an undead creature using the tooth, a skeleton, zombie, or ghoul also appears at a random location within 5 miles of you, seeking to kill the living. A humanoid killed by these undead rises as the same type of undead at the next midnight." compset="CustomSpec" summary="Implant or sow this broken translucent fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2675,7 +2675,7 @@ field[livename].text = "The Claws of Dragotha"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN15" name="15 - Ashes of the Ages and Eternal Fire" description="{b}D20 Roll:{/b} 15\n{b}Type of Tooth:{/b} jade humanoid bicuspid\n{b}Creatures Summoned:{/b} 1 dao, 1 djinni, 1 efreeti, 1 marid\n{b}Implanted Effect:{/b} You can use the tooth to cast {i}counterspell{/i} at 9th level. Once you use this property, it can&apos;t be used again until the next dawn. Whenever you complete a long rest, if you haven&apos;t used the tooth to counter a spell since your last long rest, your hit point maximum is reduced by 2d10. You die if this reduces your hit point maximum to 0." compset="CustomSpec" summary="Implant or sow this jade humanoid bicuspid for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN15" name="15 - Ashes of the Ages and Eternal Fire" description="{b}D20 Roll:{/b} 15\n{b}Type of Tooth:{/b} jade humanoid bicuspid\n{b}Creatures Summoned:{/b} 1 dao, 1 djinni, 1 efreeti, 1 marid\n{b}Implanted Effect:{/b} You can use the tooth to cast {i}counterspell{/i} at 9th level. Once you use this property, it can&apos;t be used again until the next dawn. Whenever you complete a long rest, if you haven&apos;t used the tooth to counter a spell since your last long rest, your hit point maximum is reduced by 2d10. You die if this reduces your hit point maximum to 0." compset="CustomSpec" summary="Implant or sow this jade humanoid bicuspid for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2695,7 +2695,7 @@ field[livename].text = "Ashes of the Ages and Eternal Fire"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN16" name="16 - Daughters of Bel" description="{b}D20 Roll:{/b} 16\n{b}Type of Tooth:{/b} green steel pit fiend fang\n{b}Creatures Summoned:{/b} 1 pit fiend\n{b}Implanted Effect:{/b} You can use the tooth to {i}cast dominate monster{/i} (DC 18). Once you use this property, it can&apos;t be used again until the next dawn. You also give off a strong odor of burning sulfur." compset="CustomSpec" summary="Implant or sow this green steel pit fiend fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN16" name="16 - Daughters of Bel" description="{b}D20 Roll:{/b} 16\n{b}Type of Tooth:{/b} green steel pit fiend fang\n{b}Creatures Summoned:{/b} 1 pit fiend\n{b}Implanted Effect:{/b} You can use the tooth to cast {i}dominate monster{/i} (DC 18). Once you use this property, it can&apos;t be used again until the next dawn. You also give off a strong odor of burning sulfur." compset="CustomSpec" summary="Implant or sow this green steel pit fiend fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2715,7 +2715,7 @@ field[livename].text = "Daughters of Bel"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN17" name="17 - Why the Sky Screams" description="{b}D20 Roll:{/b} 17\n{b}Type of Tooth:{/b} blue dragon fang\n{b}Creatures Summoned:{/b} 1 ancient blue dragon\n{b}Implanted Effect:{/b} You are immune to lightning damage and vulnerable to thunder damage." compset="CustomSpec" summary="Implant or sow this blue dragon fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN17" name="17 - Why the Sky Screams" description="{b}D20 Roll:{/b} 17\n{b}Type of Tooth:{/b} blue dragon fang\n{b}Creatures Summoned:{/b} 1 ancient blue dragon\n{b}Implanted Effect:{/b} You are immune to lightning damage and vulnerable to thunder damage." compset="CustomSpec" summary="Implant or sow this blue dragon fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2730,7 +2730,7 @@ perform delete[Helper.SpecUp]
 perform hero.assign[DamageVuln.dtThunder]
 perform hero.assign[DamageImm.dtLightnin]]]></eval>
     </thing>
-  <thing id="c5CTthDN18" name="18 - The Last Tarrasque" description="{b}D20 Roll:{/b} 18\n{b}Type of Tooth:{/b} jagged sliver of tarrasque tooth\n{b}Creatures Summoned:{/b} 1 tarrasque (ignores you and your commands appears for 1d4 rounds then vanishes)\n{b}Implanted Effect:{/b} You deal double damage to objects and structures. If you take 20 or more damage in one turn, you must make a DC 18 Wisdom save. On a failure, you spend your next turn in a killing rage. During this fury, you must use your action to make an unarmed strike against a creature that damaged you, or a random creature you can see if you weren&apos;t damaged by a creature, moving as close as you can to the target if you have to." compset="CustomSpec" summary="Implant or sow this jagged sliver of tarrasque tooth for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN18" name="18 - The Last Tarrasque" description="{b}D20 Roll:{/b} 18\n{b}Type of Tooth:{/b} jagged sliver of tarrasque tooth\n{b}Creatures Summoned:{/b} 1 tarrasque (ignores you and your commands appears for 1d4 rounds then vanishes)\n{b}Implanted Effect:{/b} You deal double damage to objects and structures. If you take 20 or more damage in one turn, you must make a DC 18 Wisdom save. On a failure, you spend your next turn in a killing rage. During this fury, you must use your action to make an unarmed strike against a creature that damaged you, or a random creature you can see if you weren&apos;t damaged by a creature, moving as close as you can to the target if you have to." compset="CustomSpec" summary="Implant or sow this jagged sliver of tarrasque tooth for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2743,7 +2743,7 @@ field[livename].text = "The Last Tarrasque"
 doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]]]></eval>
     </thing>
-  <thing id="c5CTthDN19" name="19 - Incendax&apos;s Tooth" description="{b}D20 Roll:{/b} 19\n{b}Type of Tooth:{/b} ruby-veined red dragon fang\n{b}Creatures Summoned:{/b} 1 ancient red dragon\n{b}Implanted Effect:{/b} You are immune to fire damage. You can use an action to breathe fire. Each creature in a 90-foot cone emanating from your mouth must make a DC 24 Dexterity save. A creature takes 26d6 fire damage on a failure or half that on a success. After using the breath weapon, you gain 2 levels of exhaustion." compset="CustomSpec" summary="Implant or sow this ruby-veined red dragon fang for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN19" name="19 - Incendax&apos;s Tooth" description="{b}D20 Roll:{/b} 19\n{b}Type of Tooth:{/b} ruby-veined red dragon fang\n{b}Creatures Summoned:{/b} 1 ancient red dragon\n{b}Implanted Effect:{/b} You are immune to fire damage. You can use an action to breathe fire. Each creature in a 90-foot cone emanating from your mouth must make a DC 24 Dexterity save. A creature takes 26d6 fire damage on a failure or half that on a success. After using the breath weapon, you gain 2 levels of exhaustion." compset="CustomSpec" summary="Implant or sow this ruby-veined red dragon fang for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>
@@ -2757,7 +2757,7 @@ doneif (field[usrIndex].value <> 1)
 perform delete[Helper.SpecUp]
 perform hero.assign[DamageImm.dtFire]]]></eval>
     </thing>
-  <thing id="c5CTthDN20" name="20 - Dahlver-Nar&apos;s Tooth" description="{b}D20 Roll:{/b} 20\n{b}Type of Tooth:{/b} dusty human molar\n{b}Creatures Summoned:{/b} 1 priest\n{b}Implanted Effect:{/b} You can use an action to call for divine aid. Describe the help you seek; the DM will decide what form it takes. Once you&apos;ve used this ability, you must wait 7 days before doing so again." compset="CustomSpec" summary="Implant or sow this dusty human molar for the described efffect." uniqueness="unique">
+  <thing id="c5CTthDN20" name="20 - Dahlver-Nar&apos;s Tooth" description="{b}D20 Roll:{/b} 20\n{b}Type of Tooth:{/b} dusty human molar\n{b}Creatures Summoned:{/b} 1 priest\n{b}Implanted Effect:{/b} You can use an action to call for divine aid. Describe the help you seek; the DM will decide what form it takes. Once you&apos;ve used this ability, you must wait 7 days before doing so again." compset="CustomSpec" summary="Implant or sow this dusty human molar for the described effect." uniqueness="unique">
     <arrayval field="usrArray" index="0" value="Vanished"/>
     <arrayval field="usrArray" index="1" value="Implanted"/>
     <arrayval field="usrArray" index="2" value="Sown"/>

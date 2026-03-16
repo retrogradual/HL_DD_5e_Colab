@@ -26,7 +26,7 @@
       <autotag group="ClSpecWhen" tag="14"/>
       </bootstrap>
     </thing>
-  <thing id="c5CBbnAnPr" name="Ancestral Protectors" description="Starting when you choose this path at 3rd level, when you rage spectral warriors appear to help you. While raging, the first creature you hit with an attack becomes the target of these spectral warriors. The spectral warriors hinder the creatures attacks. Until the start of your next turn, the target has disadvantage on any attack roll that isn&apos;t against you, and when they hit a creature other than you with an attack, that creature is granted resistance to the deamage dealt to that single attack. The effect on the target ends early when your rage ends." compset="ClSpecial" summary="Spectral warriors appear when you rage.">
+  <thing id="c5CBbnAnPr" name="Ancestral Protectors" description="Starting when you choose this path at 3rd level, when you rage spectral warriors appear to help you. While raging, the first creature you hit with an attack becomes the target of these spectral warriors. The spectral warriors hinder the creature's attacks. Until the start of your next turn, the target has disadvantage on any attack roll that isn&apos;t against you, and when they hit a creature other than you with an attack, that creature is granted resistance to the damage dealt from that single attack. The effect on the target ends early when your rage ends." compset="ClSpecial" summary="Spectral warriors appear when you rage.">
     <comment>~edited: Cpt. Coots</comment>
     <tag group="abDuration" tag="ConstRage" name="Constant While Raging" abbrev="rage"/>
     <tag group="abRange" tag="Personal"/>
@@ -53,7 +53,7 @@
     <eval phase="Render" priority="10000" index="2"><![CDATA[
       field[listname].text = "Spirit Shield (" & field[xIndex].value & "d6 damage)"]]></eval>
     </thing>
-  <thing id="c5CBbnCoSp" name="Consult the Spirits" description="At 10th level, you gain the ability to consult your ancestral spirits. When you do so, you can cast either the {i}augury{/i} or the {i}clairvoyance{/i} spell, without using a spell slot or any material components. The {i}clairvoyance{/i} spell does not creat a spherical sensor, instead summoning an invisible ancestral spirit to the chosen location. Wisdom is your spellcasting ability for these spells. \n\nAfter you use this feature, you cannot do so again until you finish a short or long rest." compset="ClSpecial">
+  <thing id="c5CBbnCoSp" name="Consult the Spirits" description="At 10th level, you gain the ability to consult your ancestral spirits. When you do so, you can cast either the {i}augury{/i} or the {i}clairvoyance{/i} spell, without using a spell slot or any material components. The {i}clairvoyance{/i} spell does not create a spherical sensor, instead summoning an invisible ancestral spirit to the chosen location. Wisdom is your spellcasting ability for these spells. \n\nAfter you use this feature, you cannot do so again until you finish a short or long rest." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="User" tag="Tracker" name="tracker" abbrev="tracker"/>
     <tag group="Usage" tag="ShortRest"/>
@@ -104,7 +104,7 @@
     <tag group="StandardDC" tag="aCON"/>
     <tag group="FeatureTyp" tag="Special"/>
     </thing>
-  <thing id="c5CBbnStoS" name="Storm Soul" description="At 6th level, your storm grants you benefits even when the aura is not active.  The benefits are based on the environment you chose for Storm Aura.\n\n{i}Desert.{/b}{/i} You gain resistance to fire damage, and you don&apos;t suffer the effects of extreme heat, as described in the {i}DMG{/i}. Moreover, as an action you can touch a flammable object that isn&apos;t being worn or carried by anyone else and set it on fire. \n\n{b}{i}Sea.{/b}{/i} You gain resistance to lightning damage, and you can breathe underwater. You also gain a swimming speed of 30 feet. \n\n{b}{i}Tundra.{/b}{/i} You gain resistance to cold damage, and you don&apos;t suffer the effects of extreme cold, as descried in the {i}DMG{/i}. Moreover, as an action, you can touch water and turn an unoccupied 5-foot cube of it into ice, which melts after 1 minute." compset="ClSpecial">
+  <thing id="c5CBbnStoS" name="Storm Soul" description="At 6th level, your storm grants you benefits even when the aura is not active.  The benefits are based on the environment you chose for Storm Aura.\n\n{b}{i}Desert.{/b}{/i} You gain resistance to fire damage, and you don&apos;t suffer the effects of extreme heat, as described in the {i}DMG{/i}. Moreover, as an action you can touch a flammable object that isn&apos;t being worn or carried by anyone else and set it on fire. \n\n{b}{i}Sea.{/b}{/i} You gain resistance to lightning damage, and you can breathe underwater. You also gain a swimming speed of 30 feet. \n\n{b}{i}Tundra.{/b}{/i} You gain resistance to cold damage, and you don&apos;t suffer the effects of extreme cold, as descried in the {i}DMG{/i}. Moreover, as an action, you can touch water and turn an unoccupied 5-foot cube of it into ice, which melts after 1 minute." compset="ClSpecial">
     <comment>Sea swimming may not stack properly.</comment>
     <tag group="abAction" tag="None"/>
     <tag group="abRange" tag="Personal"/>
@@ -203,7 +203,7 @@ field[abText].text = field[usrChosen1].chosen.field[name].text</eval>
     <tag group="FeatureTyp" tag="Special"/>
     <tag group="Usage" tag="5CperRage" name="/rage"/>
     </thing>
-  <thing id="cBbn5CZePr" name="Zealous Presence" description="At 10th level, you learn to inspire others with your divine zealotry. As a bonus action, you utter a battle cry infused with divine energy. Up to 10 other creatures of your choice within 60 feet of you that can hear you gain adavantage on attack rolls and saving throws until the start of your next turn. \n\nOnce you use this ability, you can&apos;t use it again until you have finished a long rest." compset="ClSpecial">
+  <thing id="cBbn5CZePr" name="Zealous Presence" description="At 10th level, you learn to inspire others with your divine zealotry. As a bonus action, you utter a battle cry infused with divine energy. Up to 10 other creatures of your choice within 60 feet of you that can hear you gain advantage on attack rolls and saving throws until the start of your next turn. \n\nOnce you use this ability, you can&apos;t use it again until you have finished a long rest." compset="ClSpecial">
     <fieldval field="abRange" value="60"/>
     <fieldval field="abDuration" value="Until the start of your next turn"/>
     <fieldval field="trkMax" value="1"/>
@@ -213,7 +213,7 @@ field[abText].text = field[usrChosen1].chosen.field[name].text</eval>
     <tag group="User" tag="Tracker"/>
     <tag group="Usage" tag="LongRest"/>
     </thing>
-  <thing id="c5CBbnBeDe" name="Rage Beyond Death" description="After reaching 14th level, the divine rage allows you to ignore fatal blows.\n\nWhile you&apos;re raging, having 0 hit points does not knock you unconscious. You still must make death saving throws, and you suffer the normal effects of taking damage while at 0 hit points. However, if you would die due to failing deathe saving throws, you don&apos;t die until your rage ends. When your rage ends, you die only if you still have 0 hit points." compset="ClSpecial">
+  <thing id="c5CBbnBeDe" name="Rage Beyond Death" description="After reaching 14th level, the divine rage allows you to ignore fatal blows.\n\nWhile you&apos;re raging, having 0 hit points does not knock you unconscious. You still must make death saving throws, and you suffer the normal effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don&apos;t die until your rage ends. When your rage ends, you die only if you still have 0 hit points." compset="ClSpecial">
     <tag group="FeatureTyp" tag="Special"/>
     <tag group="abAction" tag="Free"/>
     <tag group="abRange" tag="Personal"/>
@@ -453,7 +453,7 @@ field[abText].text = field[usrChosen1].chosen.field[name].text</eval>
       <autotag group="ClSpecWhen" tag="17"/>
       </bootstrap>
     </thing>
-  <thing id="c5CDrdDrea" name="Circle of Dreams" description="Druids from the Circle of Dreams hail from regions with strong ties to the Feywild and other dreamlike relms. Their guardianship of the natural world allies them with good-aligned fey. These druids seek to fill the world with a dreamy wonder. Their magic brings joy to the downtrodden, heals the wounded. The realms they protect are gleaming dreamlike places where reality and the dreamworld blur together and the inhabitants can find peace." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CDrdDrea" name="Circle of Dreams" description="Druids from the Circle of Dreams hail from regions with strong ties to the Feywild and other dreamlike realms. Their guardianship of the natural world allies them with good-aligned fey. These druids seek to fill the world with a dreamy wonder. Their magic brings joy to the downtrodden, heals the wounded. The realms they protect are gleaming dreamlike places where reality and the dreamworld blur together and the inhabitants can find peace." compset="CustomSpec" uniqueness="unique">
     <comment>Supercedes UA: Druid Circles</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpDrd" name="Druid" abbrev="Druid"/>
@@ -471,7 +471,7 @@ field[abText].text = field[usrChosen1].chosen.field[name].text</eval>
       <autotag group="ClSpecWhen" tag="14"/>
       </bootstrap>
     </thing>
-  <thing id="c5CDrdShep" name="Circle of the Shepherd" description="Druids of Circle of the Shepherd commune with the spirits of beasts and the fey, and may call to those spirits for aid. They recognize that all living beings play a role in the world, yet the focus on protecting those creatures that cannot successfully defend themselves. Shepherds see such creatures as their charges and ward of monsters that threaten them, hunters that kill more than needed., and prevent settlement on lands encroaching sacred fey sites as well as endangered animal homes. Most Shepherds are more comfortable away from the city, enjoying the company of animals and fey.\n\nMembers of this circle usually become adventurers to oppose forces threating their charges or to learm power and knowledge to safeguard those they choose to protect." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CDrdShep" name="Circle of the Shepherd" description="Druids of Circle of the Shepherd commune with the spirits of beasts and the fey, and may call to those spirits for aid. They recognize that all living beings play a role in the world, yet the focus on protecting those creatures that cannot successfully defend themselves. Shepherds see such creatures as their charges and ward of monsters that threaten them, hunters that kill more than needed., and prevent settlement on lands encroaching sacred fey sites as well as endangered animal homes. Most Shepherds are more comfortable away from the city, enjoying the company of animals and fey.\n\nMembers of this circle usually become adventurers to oppose forces threatening their charges or to learn power and knowledge to safeguard those they choose to protect." compset="CustomSpec" uniqueness="unique">
     <comment>Supercedes UA: Druid Circles</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpDrd" name="Druid" abbrev="Druid"/>
@@ -523,7 +523,7 @@ field[abText].text = field[usrChosen1].chosen.field[name].text</eval>
        linkage[table].field[cCustQuTot].arrayvalue[14] += 5
        linkage[table].field[cCustQuTot].arrayvalue[17] += 6]]></eval>
     </thing>
-  <thing id="c5CFtrPieA" name="Piercing Arrow" description="Using transmutation magic you give your arrow an ethereal quality. When you use this Arcane Shot option, you don&apos;t make an attack roll for your attack. Instead the arrow shoots foward in a line, which is 1 foot wide and 30 feet long. The arrow disappears at the end of this line. The arrow passes harmlessly through any intervening objects, ingnorming cover. Each creature in the line must make a Dexterity saving throw. On a failed save, the creature takes damage as though it were hit by the arrow, plus an extra 1d6 piercing damage. On a successful save, a target takes half as much damage.\n\nAs you reach 17th level in Fighter, the piercind damage increases to 2d6." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CFtrPieA" name="Piercing Arrow" description="Using transmutation magic, you give your arrow an ethereal quality. When you use this Arcane Shot option, you don&apos;t make an attack roll for your attack. Instead the arrow shoots forward in a line, which is 1 foot wide and 30 feet long. The arrow disappears at the end of this line. The arrow passes harmlessly through any intervening objects, ignoring cover. Each creature in the line must make a Dexterity saving throw. On a failed save, the creature takes damage as though it were hit by the arrow, plus an extra 1d6 piercing damage. On a successful save, a target takes half as much damage.\n\nAs you reach 17th level in Fighter, the piercing damage increases to 2d6." compset="CustomSpec" uniqueness="unique">
     <fieldval field="abText" value="piercing"/>
     <fieldval field="abValue" value="1"/>
     <fieldval field="abValue2" value="6"/>
@@ -596,7 +596,7 @@ field[abValue].value += 1]]></eval>
       <autotag group="ClSpecWhen" tag="18"/>
       </bootstrap>
     </thing>
-  <thing id="c5CMnkDruM" name="Way of the Drunken Master" description="The Way of the Drunken Master teaches students to fight and defend themselves using movements based on the jerky, unpredictablility of the drunkard. When fighting, a drunken master sways, appearing unsteady and provides a frustratingly hard to engage target. The drunken master&apos;s movements conceal carefully executed dances of blocks, parries, flurries of blows and retreats.\n\nDrunken masters enjoy playing the fool to bring joy  to the sad, or bring humility to the arrogant. WHen battle is joined, the drunken master is a masterful, albeit maddening foe." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CMnkDruM" name="Way of the Drunken Master" description="The Way of the Drunken Master teaches students to fight and defend themselves using movements based on the jerky unpredictability of the drunkard. When fighting, a drunken master sways, appearing unsteady and provides a frustratingly hard to engage target. The drunken master&apos;s movements conceal carefully executed dances of blocks, parries, flurries of blows, and retreats.\n\nDrunken masters enjoy playing the fool to bring joy to the sad, or bring humility to the arrogant. When battle is joined, the drunken master is a masterful, albeit maddening, foe." compset="CustomSpec" uniqueness="unique">
     <comment>Supercedes Trio of Subclasses</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpMnk" name="Monk" abbrev="Monk"/>
@@ -619,7 +619,7 @@ field[abValue].value += 1]]></eval>
       <autotag group="ClSpecWhen" tag="17"/>
       </bootstrap>
     </thing>
-  <thing id="c5CMnkWaKe" name="Way of the Kensei" description="The monks of the Way of the Kensei train endlessly with their weapons in an effort make them an extension of themselves. Originally founded on mastery of sword fighting, this tradition has expanded to include many different weapons.\n\nTo a kensei, a weapon becomes much the same as a brush does to a calligrapher. Whatever wepon the kensei has chosen, it is viewed as a tool to express the beauty and precision of the martial arts. This mastery makes a kensei a warrior without peers, intense in their devotion, practice and study of their chosen weapons." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CMnkWaKe" name="Way of the Kensei" description="The monks of the Way of the Kensei train endlessly with their weapons in an effort to make them an extension of themselves. Originally founded on mastery of sword fighting, this tradition has expanded to include many different weapons.\n\nTo a kensei, a weapon becomes much the same as a brush does to a calligrapher. Whatever weapon the kensei has chosen, it is viewed as a tool to express the beauty and precision of the martial arts. This mastery makes a kensei a warrior without peers, intense in their devotion, practice, and study of their chosen weapons." compset="CustomSpec" uniqueness="unique">
     <comment>Supercedes UA: Monk Traditions</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpMnk" name="Monk" abbrev="Monk"/>
@@ -648,7 +648,7 @@ field[abValue].value += 1]]></eval>
       <autotag group="ClSpecWhen" tag="17"/>
       </bootstrap>
     </thing>
-  <thing id="c5CBrdMaIn" name="Mantle of Inspiration" description="Starting when you join the College of Glamour at 3rd level, you gain the ability to perform a song that imbues your allies with the vigor and speed of the fey. \n\nAs a bonus action, you can expend one use of your Bardic Inspiration to change your appearance to look more wonderful. When you do so, choose a number of creatures equal to your Charisma modifier (minimum of one) that are within 60 feet of you and can see you. Each of them gains 5 temporary hit points, and can immediately use their reaction to move up to their speed, without provoking opportunity attacks. \n\nThe number of temporary hit points increases to 8 at 5th level, 11 at 10th level, and 14 at 15th level." compset="ClSpecial">
+  <thing id="c5CBrdMaIn" name="Mantle of Inspiration" description="Starting when you join the College of Glamour at 3rd level, you gain the ability to perform a song that imbues your allies with the vigor and speed of the fey. \n\nAs a bonus action, you can expend one use of your Bardic Inspiration to change your appearance to look more wonderful. When you do so, choose a number of creatures equal to your Charisma modifier (minimum of 1) that are within 60 feet of you and can see you. Each of them gains 5 temporary hit points, and can immediately use their reaction to move up to their speed, without provoking opportunity attacks. \n\nThe number of temporary hit points increases to 8 at 5th level, 11 at 10th level, and 14 at 15th level." compset="ClSpecial">
     <fieldval field="abRange" value="60"/>
     <tag group="abRange" tag="Feet" name="Feet" abbrev="ft."/>
     <tag group="abAction" tag="Bonus" name="Bonus" abbrev="Bon"/>
@@ -677,7 +677,7 @@ endif
 
 field[listname].text = field[thingname].text & " (" & thp & " Temp. HP to " & cb & " allies)"]]></eval>
     </thing>
-  <thing id="c5CBrdEntP" name="Enthralling Performance" description="You can charge your performance with seductive, fey magic, starting at 3rd level.\n\nBy performing for at least 1 minute, you can captivate a number of creatures equal to your Charisma modifier (minimum of one) that are within 60 feet of you and can see and hear you. These creatures must succeed on a Wisdom saving throw against your spell save DC or become charmed by you. While charmed in this way, the targets idolize you, speak glowing of you, and hinder those who oppose you - although they will avoid violence unless already inclined to fight for you. This effect wears off of the charmed creature after 1 hour, or if it takes damage, you attack it, or it witnesses you attacking or damaging any of its allies. \n\nIf a target succeeds on its saving throw, the target has no hint that you tried to charm it. \n\nOnce you use this ability, you can&apos;t use it again until you finish a short or long rest." compset="ClSpecial">
+  <thing id="c5CBrdEntP" name="Enthralling Performance" description="You can charge your performance with seductive, fey magic, starting at 3rd level.\n\nBy performing for at least 1 minute, you can captivate a number of creatures equal to your Charisma modifier (minimum of 1) that are within 60 feet of you and can see and hear you. These creatures must succeed on a Wisdom saving throw against your spell save DC or become charmed by you. While charmed in this way, the targets idolize you, speak glowing of you, and hinder those who oppose you - although they will avoid violence unless already inclined to fight for you. This effect wears off of the charmed creature after 1 hour, or if it takes damage, you attack it, or it witnesses you attacking or damaging any of its allies. \n\nIf a target succeeds on its saving throw, the target has no hint that you tried to charm it. \n\nOnce you use this ability, you can&apos;t use it again until you finish a short or long rest." compset="ClSpecial">
     <fieldval field="abDuration" value="1"/>
     <fieldval field="trkMax" value="1"/>
     <fieldval field="abRange" value="60"/>
@@ -942,14 +942,14 @@ endif]]></eval>
     <tag group="ChargeCalc" tag="AttrOnly"/>
     <tag group="ChargeCalc" tag="FinalMin1"/>
     </thing>
-  <thing id="c5CClrPaGr" name="Channel Divinity: Path to the Grave" description="Starting at 2nd level, you can use your Channel Divinity to mark another creature’s life force for termination. \n\nAs an action, you choose one creature within 30 feet of you that you can see, cursing it until the end of your next turn. The next time you or an ally of yours hits the creature with an attack, the cursed creature is treated as if it had vulnerablility to all of that attack&apos;s damage and ending the curse." compset="ClSpecial">
+  <thing id="c5CClrPaGr" name="Channel Divinity: Path to the Grave" description="Starting at 2nd level, you can use your Channel Divinity to mark another creature’s life force for termination. \n\nAs an action, you choose one creature within 30 feet of you that you can see, cursing it until the end of your next turn. The next time you or an ally of yours hits the creature with an attack, the cursed creature is treated as if it had vulnerability to all of that attack&apos;s damage and ending the curse." compset="ClSpecial">
     <fieldval field="abRange" value="30"/>
     <fieldval field="abDuration" value="Until the end of your next turn or struck (whichever comes first)"/>
     <tag group="abRange" tag="Feet"/>
     <tag group="abAction" tag="Action" name="Action" abbrev="Act"/>
     <tag group="abCategory" tag="ClrChanDiv" name="Cleric Channel Divinity Ability" abbrev="Cleric Channel Divinity Ability"/>
     </thing>
-  <thing id="c5CClrDeDo" name="Sentinel at Death’s Door" description="Starting at 6th level, you gain the ability to impede death’s progress. As a reaction when you or an ally that you can see within 30 feet of you suffers a critical hit, you can turn that attack into a normal hit. Any effects triggered by a critical hit are canceled.\n\nYou may use this feature a number of times equal to your Wisdom modifer (minimum of one time). You regain expended uses after you finish a long rest." compset="ClSpecial">
+  <thing id="c5CClrDeDo" name="Sentinel at Death’s Door" description="Starting at 6th level, you gain the ability to impede death’s progress. As a reaction, when you or an ally that you can see within 30 feet of you suffers a critical hit, you can turn that attack into a normal hit. Any effects triggered by a critical hit are canceled.\n\nYou may use this feature a number of times equal to your Wisdom modifier (minimum of 1). You regain expended uses after you finish a long rest." compset="ClSpecial">
     <fieldval field="abRange" value="30"/>
     <tag group="abAction" tag="Reaction" name="Reaction" abbrev="React"/>
     <tag group="abRange" tag="Feet" name="Feet" abbrev="ft."/>
@@ -987,12 +987,12 @@ field[abValue].value = #levelcount[Druid]
 
 field[trkMax].value = #levelcount[Druid]]]></eval>
     </thing>
-  <thing id="c5CDrdHeMS" name="Hearth of Moonlight and Shadow" description="At 6th level, whever you are can be called home. During a short or long rest, you can invoke a shadowy power to help guard your refuge. At the start of the rest, you touch a point in space, and an invisible, 30-foot-radius sphere of magical protection appears. The sphere cannot penetrate total cover. \n\nWhile inside the sphere, you and your allies are granted a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames isn&apos;t visible from outside the sphere. \n\nThe sphere vanishes at the end of the rest or when you leave it." compset="ClSpecial">
+  <thing id="c5CDrdHeMS" name="Hearth of Moonlight and Shadow" description="At 6th level, wherever you are can be called home. During a short or long rest, you can invoke a shadowy power to help guard your refuge. At the start of the rest, you touch a point in space, and an invisible, 30-foot-radius sphere of magical protection appears. The sphere cannot penetrate total cover. \n\nWhile inside the sphere, you and your allies are granted a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames isn&apos;t visible from outside the sphere. \n\nThe sphere vanishes at the end of the rest or when you leave it." compset="ClSpecial">
     <fieldval field="abDuration" value="for the duration of your rest or when you leave the area"/>
     <tag group="abRange" tag="Touch"/>
     <tag group="abAction" tag="ShortRest"/>
     </thing>
-  <thing id="c5CDrdHiPa" name="Hidden Paths" description="Beginning at 10th level, you can use the hidden fey pathways that transverse vast distances in the blink of an eye. As a bonus action on your turn, you can teleport up to 60 feet to an unoccupied space that you can see. Alternatively, you can use your action to teleport one willing creature you touch up to 30 feet in the same manner. \n\nYou can use this ability a number of times equal to your Wisdom modifier (minimum 1) and you regain all uses when you finish a long rest." compset="ClSpecial">
+  <thing id="c5CDrdHiPa" name="Hidden Paths" description="Beginning at 10th level, you can use the hidden fey pathways that transverse vast distances in the blink of an eye. As a bonus action on your turn, you can teleport up to 60 feet to an unoccupied space that you can see. Alternatively, you can use your action to teleport one willing creature you touch up to 30 feet in the same manner. \n\nYou can use this ability a number of times equal to your Wisdom modifier (minimum of 1) and you regain all uses when you finish a long rest." compset="ClSpecial">
     <fieldval field="abRange" value="30 or 60 feet"/>
     <tag group="abAction" tag="Action" name="Action" abbrev="Act"/>
     <tag group="abAction" tag="Bonus"/>
@@ -1004,7 +1004,7 @@ field[trkMax].value = #levelcount[Druid]]]></eval>
     <tag group="ChargeAttr" tag="aWIS"/>
     <tag group="Usage" tag="LongRest"/>
     </thing>
-  <thing id="c5CDrdWaDr" name="Walker in Dreams" description="At 14th level, you are granted the ability to travel mentally or physically through the dreamlands.\n\nAt the end of a short rest, you can cast one of the following spells without spending a spell slot or needing material components: {i}dream{/i} (with you as the messenger), {i}scrying{/i}, or {i}teleportation circle{/i}.\n\nThis use of {i}teleportation circle{/i} can only open a portal to the last location where you finished a long rest on your current plane of existence, rather than to a permanent teleportation circle. If you haven&apos;t taken a long rest on the current plane, thespell fails but isn&apos;t wasted.\n\nOnce you use this ability, you cannot do so again until you finish a long rest." compset="ClSpecial">
+  <thing id="c5CDrdWaDr" name="Walker in Dreams" description="At 14th level, you are granted the ability to travel mentally or physically through the dreamlands.\n\nAt the end of a short rest, you can cast one of the following spells without spending a spell slot or needing material components: {i}dream{/i} (with you as the messenger), {i}scrying{/i}, or {i}teleportation circle{/i}.\n\nThis use of {i}teleportation circle{/i} can only open a portal to the last location where you finished a long rest on your current plane of existence, rather than to a permanent teleportation circle. If you haven&apos;t taken a long rest on the current plane, the spell fails but isn&apos;t wasted.\n\nOnce you use this ability, you cannot do so again until you finish a long rest." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Instant"/>
@@ -1015,7 +1015,7 @@ field[trkMax].value = #levelcount[Druid]]]></eval>
     <tag group="abAction" tag="ShortRest"/>
     <tag group="Usage" tag="LongRest"/>
     </thing>
-  <thing id="c5CDrdSpWo" name="Speech of the Woods" description="Upon reaching 2nd level, you gain the power to talk with beasts and most fey creatures.\n\nYou learn to speak, read, and write Sylvan. Additionally beasts can understand your speech, and you gain the power to decipher their noises and motions. Most creatures lack the intelligence to convey or understand advanced concepts, but a friendy beast could relay what it has seen and or heard recently. This does not grant you any special kinship with beasts although you can use this ability with gifts to curry favor to help with relations." compset="ClSpecial">
+  <thing id="c5CDrdSpWo" name="Speech of the Woods" description="Upon reaching 2nd level, you gain the power to talk with beasts and most fey creatures.\n\nYou learn to speak, read, and write Sylvan. Additionally, beasts can understand your speech, and you gain the power to decipher their noises and motions. Most creatures lack the intelligence to convey or understand advanced concepts, but a friendly beast could relay what it has seen and or heard recently. This does not grant you any special kinship with beasts, although you can use this ability with gifts to curry favor to help with relations." compset="ClSpecial">
     <bootstrap thing="lSylvan"></bootstrap>
     </thing>
   <thing id="c5CDrdSpiT" name="Spirit Totem" description="At 2nd level, yuo can influence the world around you by calling forth nature spirits. As a bonus action, you can magically summon an incorporeal spirit to a point you can see with 60 feet of you. The spirit emanates a 30-foot radius aura around that point. The spirit does not count as a creature or object, though it does appear as the creature selected for the totem (see below). \n\nAs a bonus action on each of your turns, you can move the spirit up to 60 feet to a point you can see. \n\nThe spirit persists for 1 minute or until you are incapacitated. Once you use this ability, you can&apos;t do so again until you finish a short of long rest. \n\nThe effect of the spirit&apos;s aura depends on the type of spirit you summon from the options below:\n\n{b}{i}Bear Spirit.{/i}{/b} Each creature of your choice in the spirit&apos;s aura gains temporary hit points equal to your druid level + 5. In addition, your allies in the aura gain advantage on saving throws and ability checks relying on Strength.\n\n{b}{i}Hawk Spirit.{/i}{/b} When any creature makes an attack roll against a target inside the spirit&apos;s aura, you may use your reaction to grant advantage to that roll. Additionally, you and your allies have advantage on Wisdom (Perception) checks while in the aura. \n\n{b}{i}Unicorn Spirit.{/i}{/b} You and your allies are granted advantage on all ability checks made to detect creatures in the spirit&apos;s aura. If you cast a spell using a spell slot that restores hit points to any creature inside or outside of the aura, each creature of your choice inside the aura also regains hit points equal to your druid level." compset="ClSpecial">
@@ -1032,11 +1032,11 @@ field[trkMax].value = #levelcount[Druid]]]></eval>
     <tag group="abDuration" tag="Constant" name="Constant" abbrev="cons"/>
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
     </thing>
-  <thing id="c5CDrdMigS" name="Mighty Summoner" description="At 6th level, you gain the ability to conjure forth powerful beasts and fey. Any beast or fey summoned or created by your spells gains two benefits. \n\n* The creature has 2 extra hit poitns per Hit Die. \n* The damage from its natural weapons is  considered magical for the purpose of overcoming immunity and resistance to nonmagical attacks and damage." compset="ClSpecial">
+  <thing id="c5CDrdMigS" name="Mighty Summoner" description="At 6th level, you gain the ability to conjure forth powerful beasts and fey. Any beast or fey summoned or created by your spells gains two benefits. \n\n* The creature has 2 extra hit points per Hit Die. \n* The damage from its natural weapons is considered magical for the purpose of overcoming immunity and resistance to nonmagical attacks and damage." compset="ClSpecial">
     <tag group="abDuration" tag="Constant" name="Constant" abbrev="cons"/>
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
     </thing>
-  <thing id="c5CDrdFaiS" name="Faithful Summons" description="At 14th level, when you at your most defenseless, the nature spirits commune with you. If you are reduced to 0 hit points ore are incapacitated against your will, you can immediately gain the benefits of {i}conjure animals{/i} cast with a 9th-level spell slot. It summons four beasts of CR 2 or lower that you choose. The beasts appear within 20 feet of you and if they receive no commnds from you, they protect you from harm and attack your foes. The spell lasts for 1 hour, requires no concentration to maintanin, and you may dismiss it freely (no action required). \n\nOnce you use this feature, you can’t use it again until you finish a long rest." compset="ClSpecial">
+  <thing id="c5CDrdFaiS" name="Faithful Summons" description="At 14th level, when you at your most defenseless, nature spirits commune with you. If you are reduced to 0 hit points or are incapacitated against your will, you can immediately gain the benefits of {i}conjure animals{/i} cast with a 9th-level spell slot. It summons four beasts of CR 2 or lower that you choose. The beasts appear within 20 feet of you and if they receive no commands from you, they protect you from harm and attack your foes. The spell lasts for 1 hour, requires no concentration to maintain, and you may dismiss it freely (no action required). \n\nOnce you use this feature, you can’t use it again until you finish a long rest." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="User" tag="Tracker" name="tracker" abbrev="tracker"/>
     <tag group="Usage" tag="LongRest" name="/long rest" abbrev="/long rest"/>
@@ -1150,7 +1150,7 @@ field[abValue].value += 2]]></eval>
 
 field[abValue].value += 2]]></eval>
     </thing>
-  <thing id="c5CFtrGraA" name="Grasping Arrow" description="Using conjuration magic, you enchant your arrow to entangle your foe with grasping, poisonous brambles. The creature strucks takes an additional 2d6 poison damage, its speed is reduced by 10 feet, and it takes 2d6 slashing damage the first time on each turn it moves 1 foot or more without teleporting. The target or any creature that can reach it can use its action to remove the grasping brambles with a successful Strength (Athletics) check against your Arcane Shot save DC. Otherwise, the brables last for 1 minute or until you use this Arcane Shot option again. \n\nAfter you reach 18th level of fighter, the poison and slashing damage increase to 4d6 each" compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CFtrGraA" name="Grasping Arrow" description="Using conjuration magic, you enchant your arrow to entangle your foe with grasping, poisonous brambles. The creature struck takes an additional 2d6 poison damage, its speed is reduced by 10 feet, and it takes 2d6 slashing damage the first time on each turn it moves 1 foot or more without teleporting. The target or any creature that can reach it can use its action to remove the grasping brambles with a successful Strength (Athletics) check against your Arcane Shot save DC. Otherwise, the brambles last for 1 minute or until you use this Arcane Shot option again. \n\nAfter you reach 18th level of fighter, the poison and slashing damage increase to 4d6 each." compset="CustomSpec" uniqueness="unique">
     <fieldval field="abDuration" value="Until the start of your next turn"/>
     <fieldval field="abValue" value="2"/>
     <fieldval field="abValue2" value="6"/>
@@ -1230,7 +1230,7 @@ foreach pick in hero from BaseWep where " wProperty.Ammunition & ! wProperty.Loa
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
     <tag group="abAction" tag="None"/>
     </thing>
-  <thing id="c5CFtrCBPr" name="Bonus Proficiencies" description="When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: Animal Handling, History, Insight, Performance, or Persuasion. Aternatively, you learn one language of your choice." compset="ClSpecial">
+  <thing id="c5CFtrCBPr" name="Bonus Proficiencies" description="When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: Animal Handling, History, Insight, Performance, or Persuasion. Alternatively, you learn one language of your choice." compset="ClSpecial">
     <fieldval field="usrCandid1" value="(component.BaseSkill &amp; ( Reference.skAnimHand | Reference.skHistory | Reference.skInsight | Reference.skPerform | Reference.skPersuas )) | (component.BaseLang &amp; Language.l5Cchooser )"/>
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
     <tag group="abAction" tag="None" name="No action" abbrev="None"/>
@@ -1275,7 +1275,7 @@ foreach pick in hero from BaseWep where " wProperty.Ammunition & ! wProperty.Loa
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
     <tag group="abAction" tag="None"/>
     </thing>
-  <thing id="c5CFtrUnwM" name="Unwavering Mark" description="At 3rd level, you can punish your foes and foil their attacks when they are directed at your allies. When you hit a creature with a melee weapon attack, you can mark this creature until the end of your next turn. This effect ends early if you die, are incapacitated, or someone else markes the creature. \n\nWhile the marked creature is within 5 feet of you, it has disadvantage on any attack roll that doesn&apos;t target you. \n\nAdditionally, if the marked creature deals damage to anyone other than you, you can make a special melee attack as a bonus action on your next turn against the creature. You have advantage on the attack roll, and the weapon deals extra damage equal to half your fighter level if it hits. \n\nRegarless of thenumber of creatures you have marked, you can make this speciall attack a number of times equal to your Strength modifier (minimum of 1), and you regain expended uses when you finish a long rest." compset="ClSpecial">
+  <thing id="c5CFtrUnwM" name="Unwavering Mark" description="At 3rd level, you can punish your foes and foil their attacks when they are directed at your allies. When you hit a creature with a melee weapon attack, you can mark this creature until the end of your next turn. This effect ends early if you die, are incapacitated, or someone else marks the creature. \n\nWhile the marked creature is within 5 feet of you, it has disadvantage on any attack roll that doesn&apos;t target you. \n\nAdditionally, if the marked creature deals damage to anyone other than you, you can make a special melee attack as a bonus action on your next turn against the creature. You have advantage on the attack roll, and the weapon deals extra damage equal to half your fighter level if it hits. \n\nRegardless of the number of creatures you have marked, you can make this special attack a number of times equal to your Strength modifier (minimum of 1), and you regain expended uses when you finish a long rest." compset="ClSpecial">
     <tag group="User" tag="Tracker"/>
     <tag group="ChargeCalc" tag="AttrOnly"/>
     <tag group="ChargeCalc" tag="FinalMin1"/>
@@ -1319,7 +1319,7 @@ foreach pick in hero from BaseWep where "(wCategory.Melee)"
     <tag group="abAction" tag="None"/>
     <tag group="Usage" tag="UsPe5CTurn"/>
     </thing>
-  <thing id="c5CFtrVigD" name="Vigilant Defender" description="Beginning at 18th lebel, you become ever vigilant to danger. In combat, you gain a special reaction that you can take once on every creature&apos;s turn except your own. You can use this special reaction to make an opportunity attack only, and you can&apos;t use it on the same turn as you make a normal reaction." compset="ClSpecial">
+  <thing id="c5CFtrVigD" name="Vigilant Defender" description="Beginning at 18th level, you become ever vigilant to danger. In combat, you gain a special reaction that you can take once on every creature&apos;s turn except your own. You can use this special reaction to make an opportunity attack only, and you can&apos;t use it on the same turn as you make a normal reaction." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="abRange" tag="AttackMel"/>
     <tag group="abDuration" tag="Constant"/>
@@ -1327,7 +1327,7 @@ foreach pick in hero from BaseWep where "(wCategory.Melee)"
     <tag group="Usage" tag="UsPe5CTurn"/>
     <tag group="User" tag="Tracker"/>
     </thing>
-  <thing id="c5CFtrSBoP" name="Bonus Proficiencies" description="When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: History, Insight, Performance, or Persuasion. Aternatively, you learn one language of your choice." compset="ClSpecial">
+  <thing id="c5CFtrSBoP" name="Bonus Proficiencies" description="When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: History, Insight, Performance, or Persuasion. Alternatively, you learn one language of your choice." compset="ClSpecial">
     <fieldval field="usrCandid1" value="(component.BaseSkill &amp; ( Reference.skHistory | Reference.skInsight | Reference.skPerform | Reference.skPersuas )) | (component.BaseLang &amp; Language.l5Cchooser )"/>
     <tag group="abDuration" tag="Constant" name="Constant" abbrev="cons"/>
     <tag group="abRange" tag="Personal" name="Personal" abbrev="pers"/>
@@ -1422,7 +1422,7 @@ hero.child[skPersuas].field[Bonus].value += hero.child[aWIS].field[aBonus].value
     <tag group="abAction" tag="None"/>
     <tag group="Usage" tag="UsPe5CTurn"/>
     </thing>
-  <thing id="c5CFtrStDe" name="Strength Before Death" description="At 18th level, your spirit to fight can delay death&apos;s grasp. If you take damage that reduces you to 0 hit points and does not kill you outright. You can use your reaction to delay falling unconcious. You can immediately take an extra turn, interrupting the currnt turn. While you have 0 hit points during this extra turn, taking damage causes death saving throws as normal, and three death saving throw failures still kills you. When the extra turn ends, you fall unconcsious if you still have 0 hit points. \n\nOnce you use this ability, you can&apos;t use it again until you finish a long rest." compset="ClSpecial">
+  <thing id="c5CFtrStDe" name="Strength Before Death" description="At 18th level, your spirit to fight can delay death&apos;s grasp. If you take damage that reduces you to 0 hit points, you can use your reaction to delay falling unconscious. You immediately take an extra turn, interrupting the current turn. While you have 0 hit points during this extra turn, taking damage causes death saving throws as normal, and three death saving throw failures still kills you. When the extra turn ends, you fall unconcsious if you still have 0 hit points. \n\nOnce you use this ability, you can&apos;t use it again until you finish a long rest." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Instant"/>
@@ -1661,7 +1661,7 @@ foreach pick in hero from BaseWep where "!wGroup.Natural"
     <tag group="StandardDC" tag="aCHA" name="Charisma" abbrev="Charisma"/>
     <tag group="abAction" tag="Free" name="Free" abbrev="Free"/>
     </thing>
-  <thing id="c5CPalGuiS" name="Channel Divinity: Guided Strike" description="You can use your Channel Divinity to strike with divine accuracy. When youmake an attack roll, you can use your Channel Divinity to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the attack misses or hits." compset="ClSpecial">
+  <thing id="c5CPalGuiS" name="Channel Divinity: Guided Strike" description="You can use your Channel Divinity to strike with divine accuracy. When you make an attack roll, you can use your Channel Divinity to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the attack misses or hits." compset="ClSpecial">
     <fieldval field="abValue" value="10"/>
     <tag group="abCategory" tag="ClrChanDiv" name="Cleric Channel Divinity Ability" abbrev="Cleric Channel Divinity Ability"/>
     <tag group="abDuration" tag="Instant" name="Instantaneous" abbrev="inst"/>
@@ -1836,7 +1836,7 @@ field[abValue].value = round(#levelcount[Paladin]/2, 0, -1)]]></eval>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Constant"/>
     </thing>
-  <thing id="c5CRgrGlSt" name="Gloom Stalker" description="Deep under the earth, in gloomey alleyway, in dark forests and wherever the light is dim is where Gloom Stalkers make their homes. Most folk are reluctant to enter such places, but a Gloom Stalker will boldly venture into the darkness, ambushing threats before they can reach beyond the darkness. Such rangers often journey into the Underdark, but are found anywhere evil lurks in the shadows." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CRgrGlSt" name="Gloom Stalker" description="Deep under the earth, in gloomy alleyways, dark forests, and wherever the light is dim is where Gloom Stalkers make their homes. Most folk are reluctant to enter such places, but a Gloom Stalker will boldly venture into the darkness, ambushing threats before they can reach beyond the darkness. Such rangers often journey into the Underdark, but are found anywhere evil lurks in the shadows." compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpRgr"/>
     <tag group="SpecSource" tag="cHelpRgC"/>
@@ -1949,7 +1949,7 @@ endif]]></eval>
     <tag group="abAction" tag="Reaction"/>
     <tag group="abDuration" tag="Instant"/>
     </thing>
-  <thing id="c5CRgrHorW" name="Horizon Walker" description="Horizon Walkers guard against threats to the world that originate from other planes or usilize otherworldly magic to ravage the mortal realm. They keep watch over planar portals, seeking them out and venturing beyond into the Inner and Outer Planes as needed to hunt down their foes. These rangers are friendn\ly to an ybenevolent force in the universe - including dragons and elementals - that works to preserve order and life in the planes." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CRgrHorW" name="Horizon Walker" description="Horizon Walkers guard against threats to the world that originate from other planes or utilize otherworldly magic to ravage the mortal realm. They keep watch over planar portals, seeking them out and venturing beyond into the Inner and Outer Planes as needed to hunt down their foes. These rangers are friends to many forces of the universe - including dragons and elementals - that works to preserve order and life in the planes." compset="CustomSpec" uniqueness="unique">
     <comment>Supersedes UA Ranger.</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpRgr" name="Ranger" abbrev="Ranger"/>
@@ -2117,7 +2117,7 @@ field[abValue].value += 1]]></eval>
       <autotag group="SpellType" tag="cHelpRgr"/>
       </bootstrap>
     </thing>
-  <thing id="c5CRgrHunS" name="Hunter&apos;s Sense" description="Starting at 3rd level, you gain the ability to sense vital weaknesses in a creature. As an action, choose one creature within 60 feet of you that you can see. You learn immediately whether the creature has any damage vulnerabilites, resistances, or immunities and what they are. If the creature is cloacked from divination magic, you sences that it has no damage immunities, resistances, or vulnerabilities. \n\nYou can use this feature a number of times equal to your Wisdom modifer (minimum once). You regain all expended uses when you finish a long rest." compset="ClSpecial">
+  <thing id="c5CRgrHunS" name="Hunter&apos;s Sense" description="Starting at 3rd level, you gain the ability to sense vital weaknesses in a creature. As an action, choose one creature within 60 feet of you that you can see. You learn immediately whether the creature has any damage vulnerabilites, resistances, or immunities, and what they are. If the creature is clocked from divination magic, you sense that it has no damage immunities, resistances, or vulnerabilities. \n\nYou can use this feature a number of times equal to your Wisdom modifer (minimum of 1). You regain all expended uses when you finish a long rest." compset="ClSpecial">
     <fieldval field="abRange" value="60"/>
     <tag group="abAction" tag="Action"/>
     <tag group="abRange" tag="Feet"/>
@@ -2138,7 +2138,7 @@ field[abValue].value += 1]]></eval>
     <tag group="abRange" tag="Feet"/>
     <tag group="Usage" tag="UsPe5CTurn"/>
     </thing>
-  <thing id="c5CRgrSupD" name="Supernatural Defense" description="Starting at 7th level, you gain extra resistance to your prey&apos;s assaults on you. Whenever the target of your Slayer&apos;s Prey forces you to make a saving throw and whenevery you make an ability check to escape that target&apos;s grapple, you can roll a d6 and add the result to the check or saving throw." compset="ClSpecial">
+  <thing id="c5CRgrSupD" name="Supernatural Defense" description="Starting at 7th level, you gain extra resistance to your prey&apos;s assaults on you. Whenever the target of your Slayer&apos;s Prey forces you to make a saving throw and whenever you make an ability check to escape that target&apos;s grapple, you can roll a d6 and add the result to the check or saving throw." compset="ClSpecial">
     <tag group="abAction" tag="None"/>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Constant"/>
@@ -2195,7 +2195,7 @@ field[abValue].value += 1]]></eval>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Constant"/>
     </thing>
-  <thing id="c5CRogInsF" name="Insightful Fighting" description="At 3rd level, you can develop a counter to an opponents tactics by deciphering their tactics. As a bonus action, you can make a Wisdom (Insight) check opposed by a target&apos;s Charisma (Decpetion) check. The target must not be incapacitated and you must be able to see them. If the check is successful, you can use your Sneak Attack even if you don&apos;t have advantage on the attack roll, as long as you don&apos;t have disadvantage on the roll. \n\nThis benefit lasts for 1 minute or until you successfully use Insightful Fighting against a different target." compset="ClSpecial">
+  <thing id="c5CRogInsF" name="Insightful Fighting" description="At 3rd level, you can develop a counter to an opponent's tactics by deciphering their tactics. As a bonus action, you can make a Wisdom (Insight) check opposed by a target&apos;s Charisma (Deception) check. The target must not be incapacitated and you must be able to see them. If the check is successful, you can use your Sneak Attack even if you don&apos;t have advantage on the attack roll, as long as you don&apos;t have disadvantage on the roll. \n\nThis benefit lasts for 1 minute or until you successfully use Insightful Fighting against a different target." compset="ClSpecial">
     <fieldval field="abDuration" value="1"/>
     <tag group="abDuration" tag="Minute" name="Minute" abbrev="min"/>
     <tag group="abRange" tag="Sight"/>
@@ -2211,7 +2211,7 @@ doneif (tagis[Helper.ShowSpec] = 0)
 #situational[hero.child[skPercep], "Advantage on Perception checks while moving half speed or less.", field[thingname].text]
 #situational[hero.child[skInvestig], "Advantage on Investigation checks while moving half speed or less.", field[thingname].text]]]></eval>
     </thing>
-  <thing id="c5CRogUneE" name="Unerring Eye" description="At 13th level, your senses become impossible to fool. As an action, you sense any magic designed to deceive the senses within 30 feet of you. This includes the presence of illusion and shapechangers not in their original form. You sense the effect that is trying to trick you, but you gain no insight into what is being hidden or the true nature of the deceit.\n\nYou can use this feature a numbe of times equal to your Wisdom modifier (minimum once), and you regain all expended uses of it when you finish a long rest." compset="ClSpecial">
+  <thing id="c5CRogUneE" name="Unerring Eye" description="At 13th level, your senses become impossible to fool. As an action, you sense any magic designed to deceive the senses within 30 feet of you. This includes the presence of illusion and shapechangers not in their original form. You sense the effect that is trying to trick you, but you gain no insight into what is being hidden or the true nature of the deceit.\n\nYou can use this feature a number of times equal to your Wisdom modifier (minimum of 1), and you regain all expended uses of it when you finish a long rest." compset="ClSpecial">
     <tag group="User" tag="Tracker"/>
     <tag group="ChargeCalc" tag="AttrOnly"/>
     <tag group="ChargeCalc" tag="FinalMin1"/>
@@ -2269,7 +2269,7 @@ hero.childfound[cSneakAtt].field[abValue].value += 3</eval>
     <tag group="abRange" tag="Feet"/>
     <tag group="Usage" tag="UsPe5CTurn"/>
     </thing>
-  <thing id="c5CSorOthW" name="Otherworldly Wings" description="Starting at 14th level, you can manifest a pair of spectral wings from your back as a bonus action. While the wings are active, you have a flying speed of 30 feet. The wings last until you&apos;re incapacitated, you die, or you dismiss them as a bonus action.\n\nThe wings have their appearance based on what affinty you chose for Divine Magic: eagle wings for law or good, bat wings for evil or chaos, and dragonfly wings for neutrality." compset="ClSpecial">
+  <thing id="c5CSorOthW" name="Otherworldly Wings" description="Starting at 14th level, you can manifest a pair of spectral wings from your back as a bonus action. While the wings are active, you have a flying speed of 30 feet. The wings last until you&apos;re incapacitated, you die, or you dismiss them as a bonus action.\n\nThe wings have their appearance based on what affinity you chose for Divine Magic: eagle wings for law or good, bat wings for evil or chaos, and dragonfly wings for neutrality." compset="ClSpecial">
     <tag group="Helper" tag="UseOwnLev"/>
     <tag group="User" tag="Activation"/>
     <eval phase="PostAttr"><![CDATA[doneif (#levelcount[Sorcerer] < 14)
@@ -2278,7 +2278,7 @@ if (field[abilActive].value = 1) then
         #value[xFly] += 30
 endif]]></eval>
     </thing>
-  <thing id="c5CSorDivM" name="Divine Magic" description="Your divine source allows you to learn spells from the cleric class. When your Spellcasting feature lets you learn or replace a sorcerer spell or cantrip, you can choose the new spell from the cleric spell list. You must otherwise obey all other restrictions for selecting the spell. The selected spell becomes a sorcerer spell from you. \n\nIn addition, you choose an Affinty for the source of your power: good, evil, law, chaos or neutrality. You learn an additonal spell based on your choice as shown on the table. The spell is a sorcerer spell for you, but it doesn&apos;t count against your number of sorcerer spells known. If you later replace this spell, you must replace it with a spell from the cleric spell list.\n\n{b}Affinity  Spell{/b}\nGood  {i}cure wounds{/i}\nEvil  {i}inflict wounds{/i}\nLaw {i}bless{/i}\nChaos {i}bane{/i}\nNeutrality {i}protection from evil and good{/i}" compset="ClSpecial">
+  <thing id="c5CSorDivM" name="Divine Magic" description="Your divine source allows you to learn spells from the cleric class. When your Spellcasting feature lets you learn or replace a sorcerer spell or cantrip, you can choose the new spell from the cleric spell list. You must otherwise obey all other restrictions for selecting the spell. The selected spell becomes a sorcerer spell from you. \n\nIn addition, you choose an Affinity for the source of your power: good, evil, law, chaos or neutrality. You learn an additional spell based on your choice as shown on the table. The spell is a sorcerer spell for you, but it doesn&apos;t count against your number of sorcerer spells known. If you later replace this spell, you must replace it with a spell from the cleric spell list.\n\n{b}Affinity Spell{/b}\nGood      {i}cure wounds{/i}\nEvil      {i}inflict wounds{/i}\nLaw     {i}bless{/i}\nChaos     {i}bane{/i}\nNeutrality {i}protection from evil and good{/i}" compset="ClSpecial">
     <fieldval field="usrLabelAr" value="Source"/>
     <arrayval field="usrArray" index="0" value="Good"/>
     <arrayval field="usrArray" index="1" value="Evil"/>
@@ -2328,7 +2328,7 @@ endif]]></eval>
 doneif (tagis[Helper.Disable] <> 0)
 
 ~these vars will hold the tag expressions for spells and cantrips
-~ needed to pull cleric spells into the list as well as sorceror
+~ needed to pull cleric spells into the list as well as sorcerer
 
 var cantrip as string
 var spell as string
@@ -2364,7 +2364,7 @@ hero.childfound[cHelpSor].field[cSpKnoExpr].text = spell
 hero.childfound[cHelpSor].field[cSpellExpr].text = known
 hero.childfound[cHelpSor].field[cSplBkExpr].text = known]]></eval>
     </thing>
-  <thing id="c5CSorUneR" name="Unearthly Recovery" description="At 18th level, you gain the ability to recover from grievous injuries. When you have fewer than half your hit points remaining, you may take a bonus action to regain a number of hit points equal to half your hit point maximum. \n\nOnce you use thise feature, you cannot use it again until you finish a long rest." compset="ClSpecial">
+  <thing id="c5CSorUneR" name="Unearthly Recovery" description="At 18th level, you gain the ability to recover from grievous injuries. When you have fewer than half your hit points remaining, you may take a bonus action to regain a number of hit points equal to half your hit point maximum. \n\nOnce you use this feature, you cannot use it again until you finish a long rest." compset="ClSpecial">
     <fieldval field="trkMax" value="1"/>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Instant"/>
@@ -2373,7 +2373,7 @@ hero.childfound[cHelpSor].field[cSplBkExpr].text = known]]></eval>
     <tag group="Usage" tag="LongRest"/>
     </thing>
   <thing id="c5CSorXGSh" name="Shadow" description="Your innate magic comes from the Shadowfell and you are a creature of shadow. You might trace your ancestry to an entity from that place or maybe you were exposed to its fell energy and became transformed by it. \n\nThe power of of shadow magic causes changes in our appearance and presence. Your life force becomes muted as it struggles to remain apart from the dark energy coursing through you." compset="CustomSpec" uniqueness="unique">
-    <comment>Supersedes UA - Sorceror</comment>
+    <comment>Supersedes UA - Sorcerer</comment>
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpSor" name="Sorcerer" abbrev="Sorcerer"/>
     <tag group="Helper" tag="SpecUp" name="SpecUp" abbrev="SpecUp"/>
@@ -2394,7 +2394,7 @@ hero.childfound[cHelpSor].field[cSplBkExpr].text = known]]></eval>
       <autotag group="ClSpecWhen" tag="18"/>
       </bootstrap>
     </thing>
-  <thing id="c5CSorEyeD" name="Eyes of the Dark" description="At 1st level, you gain darkvision with a range of 120 feet. \n\nWhen you reach 3rd level in this class, you learn the {i}darkness{/i} spell, which doesn&apos;t count against the number of sorcerer spells known. Additionally, you can cast it by spending 2 sorcery points or by expnding a spell slot. If you cast it with sorcery points, you can see through the darkness created by the spell." compset="ClSpecial">
+  <thing id="c5CSorEyeD" name="Eyes of the Dark" description="At 1st level, you gain darkvision with a range of 120 feet. \n\nWhen you reach 3rd level in this class, you learn the {i}darkness{/i} spell, which doesn&apos;t count against the number of sorcerer spells known. Additionally, you can cast it by spending 2 sorcery points or by expending a spell slot. If you cast it with sorcery points, you can see through the darkness created by the spell." compset="ClSpecial">
     <tag group="FeatureTyp" tag="Special" name="Special" abbrev="Special"/>
     <tag group="abAction" tag="None" name="No action" abbrev="None"/>
     <bootstrap thing="raDarkVis">
@@ -2428,7 +2428,7 @@ hero.childfound[cHelpSor].field[cSplBkExpr].text = known]]></eval>
     <tag group="abAction" tag="Bonus" name="Bonus" abbrev="Bon"/>
     <tag group="abRange" tag="Feet"/>
     </thing>
-  <thing id="c5CSorUmFo" name="Umbral Form" description="Starting at 18th level, as a bonus action you can spend 6 sorcery points to magically transform yourself into a shadowy form. In this form, you cn move through other creatures as if they were difficult terrain. You take 5 force damage is you end your turn inside an object. Additionally, you have resistance to all damage except force and radiant damage. \n\nYou can remain in this form for 1 minute. The magic ends early if you become incapacitated, die, or if you dismiss it as a bonus action." compset="ClSpecial">
+  <thing id="c5CSorUmFo" name="Umbral Form" description="Starting at 18th level, as a bonus action you can spend 6 sorcery points to magically transform yourself into a shadowy form. In this form, you can move through other creatures as if they were difficult terrain. You take 5 force damage if you end your turn inside an object. Additionally, you have resistance to all damage except force and radiant damage. \n\nYou can remain in this form for 1 minute. The magic ends early if you become incapacitated, die, or if you dismiss it as a bonus action." compset="ClSpecial">
     <fieldval field="abDuration" value="1"/>
     <tag group="abRange" tag="Personal"/>
     <tag group="abAction" tag="Bonus"/>
@@ -2441,7 +2441,7 @@ if (field[abilActive].value <> 0) then
 endif]]></eval>
     </thing>
   <thing id="dc5CAtkNFR" name="All damage except force and radiant" compset="DamComType"></thing>
-  <thing id="c5CWlkCele" name="The Celestial" description="Your patron is a powerful being associated with the Upper Planes. You have bound yourself to a being such as an ancient unicor, empyrean, ki-rin or other entity existing in the planes of eternal bliss. Your pact with that being allows you to experience a slight touch of the holy light that shines through the multiverse.\n\n{b}Expanded Spell List{/b}\nThe Celestial lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.\n\n{b}Celestial Expanded Spells{/b} \n{b}Spell Level Spells{/b}\n1st               {i}cure wounds, guiding bolt{/i}\n2nd              {i}flaming sphere, lesser restoration{/i}\n3rd               {i}daylight, revivify{/i}\n4th               {i}guardian of faith, wall of fire{/i}\n5th               {i}flame strike, greater restoration{/i}" compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWlkCele" name="The Celestial" description="Your patron is a powerful being associated with the Upper Planes. You have bound yourself to a being such as an ancient unicorn, empyrean, ki-rin or other entity existing in the planes of eternal bliss. Your pact with that being allows you to experience a slight touch of the holy light that shines through the multiverse.\n\n{b}Expanded Spell List{/b}\nThe Celestial lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.\n\n{b}Celestial Expanded Spells{/b} \n{b}Spell Level Spells{/b}\n1st               {i}cure wounds, guiding bolt{/i}\n2nd              {i}flaming sphere, lesser restoration{/i}\n3rd               {i}daylight, revivify{/i}\n4th               {i}guardian of faith, wall of fire{/i}\n5th               {i}flame strike, greater restoration{/i}" compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="Helper" tag="Primary" name="Primary" abbrev="Primary"/>
     <tag group="Helper" tag="SpecUp" name="SpecUp" abbrev="SpecUp"/>
@@ -2516,7 +2516,7 @@ endif]]></eval>
 
       perform hero.assign[DamageRes.dtRadiant]]]></eval>
     </thing>
-  <thing id="c5CWlkCeRe" name="Celestial Resilience" description="At 10th level, you gain temporary hit points whenever you finish a short or long rest equal to your warlock level + your Charisma modifier. Additionally, you can choose up to 5 creaures that you can see at the end of the rest. These creatures gain temporary hit points equal to half your warlock level + your Charisma modifier.\n\n{b}Note:{/b} You will need to manually activate this temporary hit point pool on the In-Play tab in order for it to take effect." compset="ClSpecial">
+  <thing id="c5CWlkCeRe" name="Celestial Resilience" description="At 10th level, you gain temporary hit points whenever you finish a short or long rest equal to your warlock level + your Charisma modifier. Additionally, you can choose up to 5 creatures that you can see at the end of the rest. These creatures gain temporary hit points equal to half your warlock level + your Charisma modifier.\n\n{b}Note:{/b} You will need to manually activate this temporary hit point pool on the In-Play tab in order for it to take effect." compset="ClSpecial">
     <tag group="abAction" tag="None"/>
     <tag group="abRange" tag="Sight"/>
     <tag group="abDuration" tag="Instant"/>
@@ -2573,7 +2573,7 @@ hero.childfound[thp5CCelRa].field[thpMaxAllw].value = BonusHP]]></eval>
 
       perform linkage[table].pushtags[ClsAllowSp.?]</eval>
     </thing>
-  <thing id="c5CWlkHeCu" name="Hexblade’s Curse" description="Starting at 1st level, you gain the ability to place a baleful curse on an enemy. As a bonus action, choose one creature you can see within 30 feet of you. The target is cursed for 1 minute. Until the curse ends, you gain the following benefits:\n\n•  You gain a bonus to damage rolls against the cursed target. The bonus equals your proficiency bonus.\n•  Any attack roll you make against the cursed target is a critical hit on a roll of 19 or 20 on the d20.\n•  If the cursed target dies, you regain hit points equal to your warlock level + your Charisma modifier (minimum of 1 point).\n\nThe curse ends early if the target dies, you die, or you become incapacitated. \n\nYou can’t use this feature again until you finish a short or long rest." compset="ClSpecial">
+  <thing id="c5CWlkHeCu" name="Hexblade’s Curse" description="Starting at 1st level, you gain the ability to place a baleful curse on an enemy. As a bonus action, choose one creature you can see within 30 feet of you. The target is cursed for 1 minute. Until the curse ends, you gain the following benefits:\n\n•  You gain a bonus to damage rolls against the cursed target. The bonus equals your proficiency bonus.\n•  Any attack roll you make against the cursed target is a critical hit on a roll of 19 or 20 on the d20.\n•  If the cursed target dies, you regain hit points equal to your warlock level + your Charisma modifier (minimum of 1).\n\nThe curse ends early if the target dies, you die, or you become incapacitated. \n\nYou can’t use this feature again until you finish a short or long rest." compset="ClSpecial">
     <fieldval field="abDuration" value="1"/>
     <fieldval field="abRange" value="30"/>
     <fieldval field="trkMax" value="1"/>
@@ -2686,7 +2686,7 @@ field[usrCandid1].text = searchexp]]></eval>
     <tag group="Helper" tag="Tertiary" name="Tertiary" abbrev="Tertiary"/>
     <exprreq message="Prerequisite: 7th level"><![CDATA[#levelcount[Warlock] >= 7]]></exprreq>
     </thing>
-  <thing id="c5CWlkGiDe" name="Gift of the Depths" description="You gain the ability to breath underwater, and a swiming speed equal to your walking speed. \n\nAdditionally you may cast {i}water breathing{/i} without expending a spell slot. You may only cast this spell once per long rest." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWlkGiDe" name="Gift of the Depths" description="You gain the ability to breathe underwater, and a swimming speed equal to your walking speed. \n\nAdditionally, you may cast {i}water breathing{/i} without expending a spell slot. You may only cast this spell once per long rest." compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpWlk" name="Warlock" abbrev="Warlock"/>
     <tag group="abAction" tag="Action" name="Action" abbrev="Act"/>
@@ -2751,7 +2751,7 @@ perform hero.childfound[cWlkPacBla].delete[fShowWhat.WeaponsMel]]]></eval>
     <tag group="Helper" tag="Tertiary" name="Tertiary" abbrev="Tertiary"/>
     <exprreq message="Eldritch Blast cantrip required."><![CDATA[childlives[spEldrBlas] <> 0]]></exprreq>
     </thing>
-  <thing id="c5CWlkMadH" name="Maddening Hex" description="As a bonus action, you cause a psychic disturbance around the target cursed by your {i}hex{/i} spell, or other warlock features such as Hexblade&apos;s Curse or Sign of Ill Omen. Doing so, you deal psychic damage to the target and each creature of your choice within 5 feet of it equal to your Charisma modifier (minimum of 1 damage). You must be able to see the cursed target and it must be within 30 feet of you." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWlkMadH" name="Maddening Hex" description="As a bonus action, you cause a psychic disturbance around the target cursed by your {i}hex{/i} spell, or other warlock features such as Hexblade&apos;s Curse or Sign of Ill Omen. Doing so, you deal psychic damage to the target and each creature of your choice within 5 feet of it equal to your Charisma modifier (minimum of 1). You must be able to see the cursed target and it must be within 30 feet of you." compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpWlk" name="Warlock" abbrev="Warlock"/>
     <tag group="abAction" tag="Action" name="Action" abbrev="Act"/>
@@ -2767,7 +2767,7 @@ perform hero.childfound[cWlkPacBla].delete[fShowWhat.WeaponsMel]]]></eval>
     <tag group="Helper" tag="Tertiary" name="Tertiary" abbrev="Tertiary"/>
     <exprreq message="Prerequisite: 7th level"><![CDATA[#levelcount[Warlock] >= 7]]></exprreq>
     </thing>
-  <thing id="c5CWlkShrS" name="Shroud of Shadow" description="You can cast the  {i}Invisibility{/i} spell at will, without expending a spell slot." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWlkShrS" name="Shroud of Shadow" description="You can cast the {i}invisibility{/i} spell at will, without expending a spell slot." compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="SpecSource" tag="cHelpWlk" name="Warlock" abbrev="Warlock"/>
     <tag group="abCategory" tag="WlkEldInvo" name="Warlock Eldritch Invocation" abbrev="Warlock Eldritch Invocation"/>
@@ -2778,7 +2778,7 @@ perform hero.childfound[cWlkPacBla].delete[fShowWhat.WeaponsMel]]]></eval>
       </bootstrap>
     <exprreq message="Prerequisite: 15th level"><![CDATA[#levelcount[Warlock] >= 15]]></exprreq>
     </thing>
-  <thing id="c5CWlkToLe" name="Tomb of Levistus" description="You can entomb yourself in ice as a reaction to you taking damage. You gain 10 temporary hit points per warlock level, which must take as much of the triggering damge as possible. Immediately after you take the damage, you gain vulnerablility to fire damage, your speed is reduced to 0 and you become incapacitated. These effects, including any remaining hit points, all end when the ice melts away at the end of your next turn. \n\nOnce you have used this invocation, you can&apos;t do so again until you finish a short or long rest." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWlkToLe" name="Tomb of Levistus" description="You can entomb yourself in ice as a reaction to you taking damage. You gain 10 temporary hit points per warlock level, which must take as much of the triggering damage as possible. Immediately after you take the damage, you gain vulnerability to fire damage, your speed is reduced to 0 and you become incapacitated. These effects, including any remaining hit points, all end when the ice melts away at the end of your next turn. \n\nOnce you have used this invocation, you can&apos;t do so again until you finish a short or long rest." compset="CustomSpec" uniqueness="unique">
     <fieldval field="trkMax" value="1"/>
     <usesource source="5eXGTECP"/>
     <tag group="Usage" tag="ShortRest" name="/short rest" abbrev="/short rest"/>
@@ -2822,7 +2822,7 @@ hero.findchild[TempHpPool,"!fieldisempty:actIncrNam"].field[thpMaxAllw].value = 
       </bootstrap>
     <exprreq message="Prerequisist: 7th level"><![CDATA[#levelcount[Warlock] >= 7]]></exprreq>
     </thing>
-  <thing id="c5CWizWaMa" name="War Magic" description="A plethora of arcane colleges turn out wizards trained for war. The tradition of War Magic blends both priciples learned from evocation and abjuration magic, rather than specializing in either of those schools. The techniques learned from War Magic empower a caster&apos;s spells for both offense and defense. \n\nFollowers of this tradition are often known as war mages." compset="CustomSpec" uniqueness="unique">
+  <thing id="c5CWizWaMa" name="War Magic" description="A plethora of arcane colleges turn out wizards trained for war. The tradition of War Magic blends both principles learned from evocation and abjuration magic, rather than specializing in either of those schools. The techniques learned from War Magic empower a caster&apos;s spells for both offense and defense. \n\nFollowers of this tradition are often known as war mages." compset="CustomSpec" uniqueness="unique">
     <usesource source="5eXGTECP"/>
     <tag group="Helper" tag="SpecUp" name="SpecUp" abbrev="SpecUp"/>
     <tag group="ProductId" tag="Wizards" name="Wizards of the Coast, LLC" abbrev="Wizards of the Coast, LLC"/>
@@ -2858,7 +2858,7 @@ hero.findchild[TempHpPool,"!fieldisempty:actIncrNam"].field[thpMaxAllw].value = 
 
 hero.childfound[Initiative].field[Bonus].value += #attrmod[aINT]</eval>
     </thing>
-  <thing id="c5CWizPoSu" name="Power Surge" description="At 6th level, you can store magical energy in order to later empower damaging spells.\n\nYou can store a maximum number of power surges equal to your Intelligence modifier (minimum of 1). Whenever you successfully counter or end a spell with {i}counterspell{/i} or {i}dispel magic{/i} you gain an additional power surge. When you end a short rest with no power surges left you gain one power surge. When you finish a long rest, your number of power surges resets to one. \n\nYou can release a stored power surge once per turn when you deal damage to a creature or object with a wizard spell. You can spen one power surge to deal extra force damage equal to half your wizard level by spending one stored power surge.\n\n{b}Note:{/b} You must manually reset the charges on the In-Play tab to 1 when you finish a short or long rest." compset="ClSpecial">
+  <thing id="c5CWizPoSu" name="Power Surge" description="At 6th level, you can store magical energy in order to later empower damaging spells.\n\nYou can store a maximum number of power surges equal to your Intelligence modifier (minimum of 1). Whenever you successfully counter or end a spell with {i}counterspell{/i} or {i}dispel magic{/i}, you gain an additional power surge. When you end a short rest with no power surges left, you gain one power surge. When you finish a long rest, your number of power surges resets to one. \n\nYou can release a stored power surge once per turn when you deal damage to a creature or object with a wizard spell. You can spend one stored power surge to deal extra force damage equal to half your wizard level.\n\n{b}Note:{/b} You must manually reset the charges on the In-Play tab to 1 when you finish a short or long rest." compset="ClSpecial">
     <comment>Can you script to reset to 1?</comment>
     <tag group="abRange" tag="Personal"/>
     <tag group="abDuration" tag="Constant"/>
