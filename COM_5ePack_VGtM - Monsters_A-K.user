@@ -1741,7 +1741,7 @@ nexteach]]></eval>
     <tag group="Helper" tag="ShowSpec"/>
     <tag group="FeatureTyp" tag="Special"/>
     </thing>
-  <thing id="ra5CFlSnFl" name="Flail Tentacles" description="The flail snail has five flail tentacles. Whenever the snale takes 10 damage or more on a single turn, one of its tentacles dies. If even one tentacle remains, the snail regrows all dead ones within 1d4 days. If all the tentacles die, the snail retracts into its shell, gaining total cover, and it begins wailing, a sound that can be heard for 600 feet, stopping only when it dies 5d6 minutes later. Healing magic that restores limbs, such as the {i}regenerate{/i} sepll, can halt this dying process." compset="RaceSpec">
+  <thing id="ra5CFlSnFl" name="Flail Tentacles" description="The flail snail has five flail tentacles. Whenever the snale takes 10 damage or more on a single turn, one of its tentacles dies. If even one tentacle remains, the snail regrows all dead ones within 1d4 days. If all the tentacles die, the snail retracts into its shell, gaining total cover, and it begins wailing, a sound that can be heard for 600 feet, stopping only when it dies 5d6 minutes later. Healing magic that restores limbs, such as the {i}regenerate{/i} spell, can halt this dying process." compset="RaceSpec">
     <tag group="Helper" tag="ShowSpec"/>
     <tag group="FeatureTyp" tag="Special"/>
     </thing>

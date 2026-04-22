@@ -276,7 +276,7 @@ hero.findchild[TempHpPool,"Value.2"].field[thpMaxAllw].value = temphp]]></eval>
     <usesource source="5ePHBCP"/>
     <tag group="Helper" tag="ShowSpec"/>
     </thing>
-  <thing id="ft5CMagIni" name="Magic Initiate" description="You gain two cantrips and one 1st-level spell from the selected full caster class. Your spellcasting ability is the same as the class you selected. You can cast the 1st-level sepll once per long rest.\n\n{b}Note:{/b} Once you select the class a new tab {b}Magic Initiate{/b} will appear allowing you to select your two cantrips and one 1st-level spell.\n\nDue to how {i}find familiar{/i} scripts work, if you choose this spell, the &quot;Add a Familiar&quot; link will appear either on the Class tab or on the Spells tab depending on whether or not the base class can cast spells." compset="Feat" uniqueness="useronce">
+  <thing id="ft5CMagIni" name="Magic Initiate" description="You gain two cantrips and one 1st-level spell from the selected full caster class. Your spellcasting ability is the same as the class you selected. You can cast the 1st-level spell once per long rest.\n\n{b}Note:{/b} Once you select the class a new tab {b}Magic Initiate{/b} will appear allowing you to select your two cantrips and one 1st-level spell.\n\nDue to how {i}find familiar{/i} scripts work, if you choose this spell, the &quot;Add a Familiar&quot; link will appear either on the Class tab or on the Spells tab depending on whether or not the base class can cast spells." compset="Feat" uniqueness="useronce">
     <fieldval field="usrCandid1" value="component.Class &amp; CasterSrc.? &amp; (Helper.FullCaster|Helper.WarlocCast)"/>
     <fieldval field="abValue5" value="2"/>
     <usesource source="5ePHBCP"/>
